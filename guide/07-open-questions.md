@@ -22,3 +22,4 @@ Decided 10 October 2026 and removed from this list: "Built for Progress" (campai
 14. **Blog:** confirm reka.re/blog.
 15. **Orange inside AntaraX products** (Frame uses `#FB9800`): allowed, or reserved for REKA?
 16. **Managed AI pricing:** published starting point, or quoted per engagement?
+17. **Design tokens format** (29 November 2026, from the comparison with industry standards). `tokens/tokens.json` writes each token as `value` and `use`. The format that design tools and token builders read (the W3C Design Tokens Community Group's) writes `$value` and `$type`. *Recommendation:* keep this file as the source and generate a second file in that format. Same question as AntaraX kit question 35.
