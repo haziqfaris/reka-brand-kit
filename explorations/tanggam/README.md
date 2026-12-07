@@ -58,6 +58,7 @@ Start with [review.md](review.md), then open [gallery.html](gallery.html). Every
 | [spec-draft.md](spec-draft.md) | Construction grammar v0.2 (revises v0.1 below; not approved) |
 | [integration-proposal.md](integration-proposal.md), [integration/](integration/) | Proposed changes to the guidelines, ai-docs, assets and tokens, with previews |
 | [validation-report.md](validation-report.md) | SVG, small-size, contrast, brand-rule and gallery checks |
+| [brief/REKA-MAIL-BRAND-BRIEF.md](brief/REKA-MAIL-BRAND-BRIEF.md) | Preliminary REKA-mail brand brief for product teams in other repositories |
 | `reka-mail/` | The chosen REKA-mail mark, SIMPANG refined: mono, colours, tiles, favicon, pixel, construction, clear space, spec |
 | `candidates/` | 15 round-2 REKA-mail candidates, each with a 16 to 24 px build |
 | `primitives/` | 16 primitives and `sprite.svg` |
