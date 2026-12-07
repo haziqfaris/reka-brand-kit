@@ -205,7 +205,7 @@ def ic_notes():   # plate with diagonal slot (pencil-free)
     return Glyph([plate(3, 3, 21, 21, br=6)], cuts=[cut([(6, 10), (13, 10)], 2), cut([(6, 14.5), (11, 14.5)], 2)], holes=[(16.5, 7.5, 1.5)])
 
 ICONS = [
-    ("mail", "Mail", None),  # filled with the selected candidate at build time
+    ("mail", "Mail", None),  # SIMPANG final (owner choice), filled at build time
     ("drive", "Drive", ic_drive),
     ("docs", "Docs", ic_docs),
     ("calendar", "Calendar", ic_calendar),

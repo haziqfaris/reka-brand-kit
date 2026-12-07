@@ -1,7 +1,7 @@
 # Proposed integration into the REKA Brand Kit
 
 Status: proposal only, not applied · 7 December 2026
-Applies after the owner approves decisions 1 to 3 in `review.md`. Until then nothing in `brand-guidelines.html`, `ai-docs/`, `tokens/` or `assets/` changes.
+The REKA-mail mark is chosen (SIMPANG). The rest applies after the owner approves the two remaining decisions in `review.md`. Until then nothing in `brand-guidelines.html`, `ai-docs/`, `tokens/` or `assets/` changes.
 
 The order follows `AGENTS.md`: guidelines first, then the ai-doc exports, then tokens, then the decision log.
 
@@ -12,7 +12,7 @@ The order follows `AGENTS.md`: guidelines first, then the ai-doc exports, then t
 | 05 Graphic language, after `#motifs` | New section `#tanggam`: "Tanggam construction". Principles, grid, angles, primitives, gaps, holes, colourways, levels L01 to L04, do-nots. States that it builds symbols and never touches the master mark, stripes or UI corners. | `integration/guidelines-section-preview.html` |
 | 05 Graphic language, `#motifs` | One sentence: "For new symbols, build with Tanggam (below); for interface instrumentation, reuse these HUD primitives." Resolves conflict T1 without loosening the HUD rule. | same file |
 | 05 Graphic language, `#motion` | Add "Assembly: separate, align, join, create" under "Reveal structure", with timings and the reduced-motion end state. | same file |
-| 02 Logo, `#product-marks` | Once a mark is chosen: REKA-mail slot with mono, dark tile and light tile downloads and the co-lockup rule (glyph never inside the disc, X clear space from the master). The other reserved slots stay. | after decision 1 |
+| 02 Logo, `#product-marks` | REKA-mail slot with the SIMPANG mark: mono, dark, light and orange tiles, favicon and pixel downloads; clear space a quarter of the mark's width; co-lockup: official REKA lockup, a rule, then the product mark and name, keeping the master's own clear space. The other reserved slots stay. | gallery #reka-mail |
 | 07 Digital UI | One line: app tiles use the product-header cut; OS masks are applied by the platform. | same file |
 
 The guidelines page embeds downloads as base64 (`SRCDATA`). New SVGs would be added to that map the same way existing ones are.
@@ -25,7 +25,7 @@ The guidelines page embeds downloads as base64 (`SRCDATA`). New SVGs would be ad
 
 ## 3. `assets/`
 
-- New folder `assets/tanggam/` with `primitives/*.svg`, `sprite.svg` and, after decision 1, `reka-mail.svg`, `reka-mail-small.svg`, `reka-mail-tile-dark.svg`, `reka-mail-tile-light.svg`.
+- New folder `assets/tanggam/` with `primitives/*.svg`, `sprite.svg` and the REKA-mail set from `explorations/tanggam/reka-mail/` (mark, colour builds, tiles, favicon, pixel).
 - No existing asset path moves or changes. Exploration files stay in `explorations/tanggam/` as the record.
 
 ## 4. `tokens/`
@@ -43,7 +43,7 @@ No colour token changes. `site.css` and `site.json` are website exports and are 
 
 ## 5. `guide/`
 
-- `06-decisions-log.md`: one dated entry recording the owner's three decisions.
+- `06-decisions-log.md`: the REKA-mail choice is logged (7 December 2026); add the grammar and primitives decisions when made.
 - `07-open-questions.md`: remove the Tanggam questions once answered (they were added on this branch).
 - `01-reconciliation.md`: no change needed; Tanggam introduces no conflict with the October decisions.
 

@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from concepts import CANDIDATES, ICONS
+from tg import metrics
 from shapely.geometry import MultiPolygon
 
 ALLOWED = {c.upper() for c in """#8A8A90 #FB9800 #FFB23E #E65D01 #0B0B0C #161618 #1D1D20 #26262C #232327 #2C2C31 #131315 #F1F1F0 #B9B9BD
@@ -138,6 +139,23 @@ add("24 px: every part stays separate", f"{len(ok24)} of {len(rows)}", len(ok24)
     ", ".join(f'{r["id"]} {r["name"]}' for r in rows if not r["ok24"]))
 rec_ok = all(r["ok16"] for r in rows if r["id"] in ("01", "06", "02"))
 add("Shortlist (PASAK, BILAH, LALUAN) intact at 16 px", "yes" if rec_ok else "no", rec_ok)
+
+from simpang import g1 as simpang_final
+_f = simpang_final()
+fin = {px: components(raster(_f.solid, px)) for px in (16, 24, 32)}
+results["final_mark"] = dict(parts=len(_f.pieces()), components=fin, metrics=metrics(_f))
+add("REKA-mail mark (SIMPANG, refined): all parts separate at 16, 24 and 32 px", f"{fin[16]}/{fin[24]}/{fin[32]} of {len(_f.pieces())}", all(n == len(_f.pieces()) for n in fin.values()))
+acute = 0
+for p in _f.pieces():
+    pts = list(p.exterior.coords)[:-1]
+    import math
+    for i in range(len(pts)):
+        a, b, c = pts[i - 1], pts[i], pts[(i + 1) % len(pts)]
+        v1 = (a[0] - b[0], a[1] - b[1]); v2 = (c[0] - b[0], c[1] - b[1])
+        ang = math.degrees(math.acos(max(-1, min(1, (v1[0]*v2[0] + v1[1]*v2[1]) / (math.hypot(*v1) * math.hypot(*v2))))))
+        if ang < 89.5:
+            acute += 1
+add("REKA-mail mark: no acute corners (every corner 90 or 135 degrees)", f"{acute} acute", acute == 0)
 
 # ------------------------------------------------------------------ 4. contrast
 def lum(h):

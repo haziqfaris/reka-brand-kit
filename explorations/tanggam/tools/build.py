@@ -12,8 +12,8 @@ from shapely.geometry import Polygon, MultiPolygon, Point
 from shapely.geometry.polygon import orient
 
 ROOT = os.path.dirname(HERE)
-RECOMMENDED = ["01", "06", "02"]   # PASAK, BILAH, LALUAN (recommendation only)
-MAIL_PLACEHOLDER = "01"            # used in the icon family until the owner chooses
+RECOMMENDED = ["01", "06", "02"]   # round-2 shortlist (superseded)
+SELECTED = "11"                    # owner chose SIMPANG on 7 December 2026
 
 C = dict(orange="#FB9800", hi="#FFB23E", dk="#E65D01", n0="#0B0B0C", n1="#161618", n2="#1D1D20",
          n3="#26262C", n4="#232327", n5="#2C2C31", ink="#F1F1F0", ink2="#B9B9BD", mute="#76767C",
@@ -48,7 +48,7 @@ for cid, name, en, meta, fn, why, prov in CANDIDATES:
     w(base + ".svg", glyph_svg(full, f"REKA-mail candidate {cid} {name} ({en})", note))
     w(base + "-small.svg", glyph_svg(small, f"REKA-mail candidate {cid} {name} ({en}), 16 to 24 px build", note + " Holes removed for small sizes."))
     data["candidates"].append(dict(id=cid, name=name, en=en, metaphor=meta, why=why, prov=prov,
-                                   d=full, ds=small, m=m, ms=ms, file=base + ".svg", rec=cid in RECOMMENDED))
+                                   d=full, ds=small, m=m, ms=ms, file=base + ".svg", rec=cid in RECOMMENDED, sel=cid == SELECTED))
 
 # ---------------------------------------------------------------- primitives
 for name, en, rule, fn in PRIMITIVES:
@@ -60,7 +60,9 @@ sprite = "".join(f'<symbol id="tg-{slug(p["name"])}" viewBox="0 0 24 24"><title>
 w("primitives/sprite.svg", f'<svg xmlns="http://www.w3.org/2000/svg" style="display:none">{sprite}</svg>\n')
 
 # ---------------------------------------------------------------- icons (illustrative family)
-mail = next(c for c in data["candidates"] if c["id"] == MAIL_PLACEHOLDER)
+from simpang import g1 as simpang_final, VARIANTS as SIMPANG_VARIANTS
+_mf = simpang_final()
+mail = dict(d=_mf.path(True), ds=_mf.path(False))
 for key, label, fn in ICONS:
     if fn is None:
         d, ds = mail["d"], mail["ds"]
@@ -176,16 +178,10 @@ def extrude(poly_, depth, top, side_a, side_b, s=8, ox=0, oy=0, edge=None, z0=0,
         out.append(f'<path fill="{C["n0"]}" d="M' + "L".join(f"{x:.1f} {y:.1f}" for x, y in hh) + 'Z"/>')
     return "".join(out)
 
-def pasak_parts():
-    g = next(fn for cid, *_r in CANDIDATES if cid == "01" for fn in [_r[3]])()
-    ps = sorted(g.pieces(), key=lambda p: p.area, reverse=True)
-    key = min(ps, key=lambda p: p.area)
-    plates_ = [p for p in ps if p is not key]
-    return plates_, key
-
-plates_, key = pasak_parts()
-ul = min(plates_, key=lambda p: p.centroid.x + p.centroid.y)
-lr = max(plates_, key=lambda p: p.centroid.x + p.centroid.y)
+_parts = simpang_final().pieces()
+key = max(_parts, key=lambda p: p.centroid.x)          # the wedge: the routed part
+ul = min(_parts, key=lambda p: p.centroid.y)           # top plate
+lr = max(_parts, key=lambda p: p.centroid.y)           # bottom plate
 from shapely import affinity as AF
 
 def ill(name, body, title, wd=640, ht=400, bg=None):
@@ -198,24 +194,27 @@ def ill(name, body, title, wd=640, ht=400, bg=None):
 ILL = {}
 mono = "font-family='JetBrains Mono, ui-monospace, monospace'"
 # L01 flat assembly sequence
+def ovec(p, d):
+    cx, cy = p.centroid.x - 12, p.centroid.y - 12
+    n = math.hypot(cx, cy) or 1
+    return cx / n * d, cy / n * d
 body = ""
-kc0 = key.centroid
-steps = [("SEPARATE", 3, 6, 0), ("ALIGN", 1.5, 3, 0), ("JOIN", 0, 0, 0), ("CREATE", 0, 0, 1)]
-for i, (lab, dx, dk, done) in enumerate(steps):
+steps = [("SEPARATE", 4, 0), ("ALIGN", 2, 0), ("JOIN", 0, 0), ("CREATE", 0, 1)]
+for i, (lab, dx, done) in enumerate(steps):
     ox = 22 + i * 152
-    def pp(p, tx, ty):
+    def pp(p, d):
+        tx, ty = ovec(p, d)
         p = AF.translate(p, tx, ty)
         return "M" + "L".join(f"{fmt(ox + x * 4.6)} {fmt(34 + y * 4.6)}" for x, y in list(orient(p, 1).exterior.coords)[:-1]) + "Z"
-    body += f'<path fill="currentColor" d="{pp(ul, -dx, -dx)}{pp(lr, dx, dx)}"/>'
-    kc = C["orange"] if done else C["mute"]
-    hx, hy = ox + (kc0.x + dk) * 4.6, 34 + (kc0.y - dk) * 4.6
-    body += f'<path fill="{kc}" fill-rule="evenodd" d="{pp(key, dk, -dk)}M{fmt(hx-6.9)} {fmt(hy)}a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z"/>'
+    col = C["orange"] if done else "currentColor"
+    body += f'<path fill="{col}" d="{pp(ul, dx)}{pp(lr, dx)}"/>'
+    body += f'<path fill="{C["orange"] if done else C["mute"]}" d="{pp(key, dx * 1.5)}"/>'
     body += f'<text x="{ox + 55}" y="190" text-anchor="middle" {mono} font-size="11" letter-spacing="1.4" fill="currentColor" opacity=".7">{i+1:02d} {lab}</text>'
-ILL["l01"] = ill("l01-flat-assembly", body, "L01 flat: separate, align, join, create (draft)", 640, 210)
+ILL["l01"] = ill("l01-flat-assembly", body, "L01 flat: SIMPANG separate, align, join, create (draft)", 640, 210)
 
-R = lambda p: rot(p, 90)
+R = lambda p: p
 ulr, lrr, keyr = R(ul), R(lr), R(key)
-khole = (keyr.centroid.x, keyr.centroid.y, 1.5)
+khole = (keyr.centroid.x, keyr.centroid.y, 0)
 
 def outward(p, d):
     cx, cy = p.centroid.x - 12, p.centroid.y - 12
@@ -234,36 +233,36 @@ def wire(p, z, s=9, ox=300, oy=200, depth=1.4):
         a, b = iso(x, y, z, s, ox, oy); c, d = iso(x, y, z + depth, s, ox, oy)
         o += f'<path d="M{a:.1f} {b:.1f}L{c:.1f} {d:.1f}"/>'
     return o
-body += wire(outward(ulr, 4), 0, ox=310) + wire(outward(lrr, 4), 0, ox=310) + wire(keyr, 9, ox=310)
+body += wire(outward(ulr, 4), 0, ox=360, oy=230) + wire(outward(lrr, 4), 0, ox=360, oy=230) + wire(keyr, 9, ox=360, oy=230)
 body += '</g>'
 a_, b_ = iso(khole[0], khole[1], 1.4, 9, 310, 200); c_, d_ = iso(khole[0], khole[1], 9, 9, 310, 200)
-body += f'<path d="M{a_:.1f} {b_:.1f}L{c_:.1f} {d_:.1f}" stroke="{C["orange"]}" stroke-width="1" stroke-dasharray="3 4" opacity=".85"/>'
-labs = [("KEY 8.8U / R1.5", keyr, 10.4, 1), ("GAP 2U ON 45°", outward(ulr, 4), 1.4, 1), ("PLATE / CHAMFER 3", outward(lrr, 4), 1.4, -1)]
+body += '' and f'<path d="M{a_:.1f} {b_:.1f}L{c_:.1f} {d_:.1f}" stroke="{C["orange"]}" stroke-width="1" stroke-dasharray="3 4" opacity=".85"/>'
+labs = [("WEDGE / 90° TIP", keyr, 10.4, 1), ("SEAM 2U ON 45°", outward(ulr, 4), 1.4, 1), ("PLATE / CHAMFER 4", outward(lrr, 4), 1.4, -1)]
 for txt, p, z, sd in labs:
     bx = (max if sd > 0 else min)(p.exterior.coords, key=lambda t: t[0] - t[1])
-    X, Y = iso(bx[0], bx[1], z, 9, 310, 200)
+    X, Y = iso(bx[0], bx[1], z, 9, 360, 230)
     x2 = X + 54 * sd
     anc = "start" if sd > 0 else "end"
     body += f'<path d="M{X+6*sd:.1f} {Y:.1f}H{x2:.1f}" stroke="currentColor" opacity=".4"/><text x="{x2+6*sd:.1f}" y="{Y+4:.1f}" text-anchor="{anc}" {mono} font-size="10" letter-spacing="1" fill="currentColor" opacity=".75">{txt}</text>'
-ILL["l02"] = ill("l02-wireframe-exploded", body, "L02 technical wireframe: exploded PASAK assembly (draft)", 640, 400)
+ILL["l02"] = ill("l02-wireframe-exploded", body, "L02 technical wireframe: exploded SIMPANG assembly (draft)", 640, 400)
 
 # L03 matte neutral spatial, exploded in plane
 body = ""
 for p, z, top in sorted([(outward(ulr, 4), 0, "#3A3A40"), (outward(lrr, 4), 0, "#3A3A40")], key=lambda t: t[0].centroid.x + t[0].centroid.y):
-    body += extrude(p, 1.6, top, "#232327", "#2C2C31", 10, 320, 110)
-body += extrude(keyr, 1.6, "#55555D", "#26262C", "#2C2C31", 10, 320, 110, z0=7, holes=[khole])
+    body += extrude(p, 1.6, top, "#232327", "#2C2C31", 10, 330, 150)
+body += extrude(keyr, 1.6, "#55555D", "#26262C", "#2C2C31", 10, 330, 150, z0=5, holes=[])
 ILL["l03"] = ill("l03-matte-spatial", body, "L03 spatial matte neutral components, exploded (draft)", 640, 400)
 
 # L04 precision machined, assembled; orange only on the key
 body = ""
 for p in sorted([ulr, lrr], key=lambda q: q.centroid.x + q.centroid.y):
-    body += extrude(p, 1.6, "#2C2C31", "#131315", "#1D1D20", 10, 320, 110, edge="#76767C")
-body += extrude(keyr, 1.6, C["orange"], C["dk"], "#B54708", 10, 320, 110, z0=0.6, holes=[khole])
+    body += extrude(p, 1.6, "#2C2C31", "#131315", "#1D1D20", 10, 330, 150, edge="#76767C")
+body += extrude(keyr, 1.6, C["orange"], C["dk"], "#B54708", 10, 330, 150, z0=0.6, holes=[])
 ILL["l04"] = ill("l04-machined", body, "L04 signature precision-machined material, assembled (draft)", 640, 400)
 
 data["patterns"] = P
 data["illustrations"] = ILL
-data["mail_placeholder"] = MAIL_PLACEHOLDER
+data["selected"] = SELECTED
 with open(os.path.join(ROOT, "data.json"), "w") as f:
     json.dump(data, f, indent=1)
 print("candidates", len(data["candidates"]), "primitives", len(data["primitives"]), "icons", len(data["icons"]))

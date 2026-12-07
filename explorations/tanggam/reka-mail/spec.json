@@ -1,0 +1,255 @@
+{
+ "name": "SIMPANG",
+ "meaning": "Junction: one inbound channel, two outbound routes, three fitted parts",
+ "grid": 24,
+ "live_inset": 2,
+ "chamfer": "4u major on all four corners",
+ "inbound_channel": 2.5,
+ "outbound_seams": 2.0,
+ "junction": [
+  12,
+  12
+ ],
+ "exits": "Seams leave at 45 degrees and cross the top-right and bottom-right chamfers at right angles: no acute corners",
+ "holes": "none (avoids an eye reading on the wedge; keeps the small build identical to the master)",
+ "parts": 3,
+ "metrics": {
+  "pieces": 3,
+  "min_gap": 2.0,
+  "min_feature": 7.0,
+  "ink": 0.749,
+  "bounds": [
+   2.0,
+   2.0,
+   22.0,
+   22.0
+  ]
+ },
+ "pixel": [
+  ".######.",
+  "######.#",
+  "#####.##",
+  ".....###",
+  ".....###",
+  "#####.##",
+  "######.#",
+  ".######."
+ ],
+ "clear_space": "X = 1/4 of the mark width on every side",
+ "min_size": "16 px glyph; 24 px tile",
+ "colourways": [
+  "#FB9800 on #0B0B0C (default)",
+  "#F1F1F0 or #FFFFFF on #0B0B0C",
+  "#1D1D1D on #F7F6F3",
+  "#0B0B0C on #FB9800 (tile)",
+  "#E65D01 on #F7F6F3 (24 px and up)"
+ ],
+ "variants": [
+  {
+   "k": "A",
+   "name": "Round 2 as reviewed",
+   "d": "M22 22L22 2L21.41 2L11.41 12L21.41 22ZM2 19L5 22L18.59 22L9.59 13L2 13ZM5 2L2 5L2 11L9.59 11L18.59 2ZM17.45 12a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 5.0,
+    "ink": 0.79,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "B",
+   "name": "Major chamfers, flat wedge tip",
+   "d": "M22 22L22 2L20.41 2L12.41 10L12.5 10L12.5 14L12.41 14L20.41 22ZM2 18L6 22L17.59 22L9.59 14L9 14L9 13.41L8.59 13L2 13ZM6 2L2 6L2 11L8.59 11L9 10.59L9 10L9.59 10L17.59 2ZM16.7 12a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 4.75,
+    "ink": 0.763,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "C",
+   "name": "Channel in, seams out",
+   "d": "M22 20L22 4L20.71 2.71L11.41 12L20.71 21.29ZM2 18L6 22L18.59 22L9.84 13.25L2 13.25ZM6 2L2 6L2 10.75L9.84 10.75L18.59 2ZM17.1 12a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 4.5,
+    "ink": 0.753,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "D",
+   "name": "Wedge as a separate key",
+   "d": "M22 2.5L12.5 12L22 21.5ZM2 10.75L10.92 10.75L19.67 2L6 2L2 6ZM19.67 22L10.92 13.25L2 13.25L2 18L6 22ZM17.1 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 3.75,
+    "ink": 0.75,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "E",
+   "name": "Asymmetric, rising diagonal",
+   "d": "M2 22L18 22L22 18L22 15L2 15ZM22 2L20 2L20.71 2.71L10.41 13L22 13ZM6 2L2 6L2 13L7.59 13L18.59 2ZM16.9 18.2a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0ZM4.5 5.8a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 1.41,
+    "min_feature": 3.0,
+    "ink": 0.757,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "F",
+   "name": "Refined",
+   "d": "M22 22L22 2L20.91 2L11.5 11.41L11.5 12.59L20.91 22ZM2 18L6 22L18.09 22L9.34 13.25L2 13.25ZM6 2L2 6L2 10.75L9.34 10.75L18.09 2ZM16.45 12a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 4.5,
+    "ink": 0.761,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "G",
+   "name": "Octagon, perpendicular exits",
+   "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 7.0,
+    "ink": 0.749,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "H",
+   "name": "G with two holes",
+   "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29ZM4.9 6.8a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0ZM4.9 17.2a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 3.5,
+    "ink": 0.723,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "I",
+   "name": "G, tip flat, wedge hole",
+   "d": "M22 18L22 6L20.71 4.71L13.5 11.91L13.5 12.09L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29ZM17.3 12a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 3.25,
+    "ink": 0.736,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "J",
+   "name": "G, all channels 2.5u",
+   "d": "M22 18L22 6L20.88 4.88L13.77 12L20.88 19.12ZM2 18L6 22L18 22L19.12 20.88L11.48 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.48 10.75L19.12 3.12Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.5,
+    "min_feature": 6.75,
+    "ink": 0.723,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "K",
+   "name": "G, signature cut tl, one hole",
+   "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 20L4 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L8 2L2 8L2 10.75L11.84 10.75L19.29 3.29ZM4.9 6.8a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 3.5,
+    "ink": 0.726,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
+   "k": "P",
+   "name": "Pixel 8x8",
+   "d": "M12 7L12 9.5L9.5 9.5L9.5 14.5L12 14.5L12 17L14.5 17L14.5 19.5L17 19.5L17 22L22 22L22 14.5L19.5 14.5L19.5 9.5L22 9.5L22 2L17 2L17 4.5L14.5 4.5L14.5 7ZM19.5 14.5L19.5 17L17 17L17 14.5ZM19.5 9.5L17 9.5L17 7L19.5 7ZM2 14.5L2 22L12 22L12 19.5L9.5 19.5L9.5 17L7 17L7 14.5ZM7 9.5L7 7L9.5 7L9.5 4.5L12 4.5L12 2L2 2L2 9.5Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.5,
+    "min_feature": 2.25,
+    "ink": 0.656,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  }
+ ],
+ "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29Z",
+ "pixel_d": "M2 14.5L2 19.5L4.5 19.5L4.5 22L19.5 22L19.5 19.5L17 19.5L17 17L14.5 17L14.5 14.5ZM19.5 19.5L22 19.5L22 4.5L19.5 4.5L19.5 7L17 7L17 9.5L14.5 9.5L14.5 14.5L17 14.5L17 17L19.5 17ZM14.5 9.5L14.5 7L17 7L17 4.5L19.5 4.5L19.5 2L4.5 2L4.5 4.5L2 4.5L2 9.5Z"
+}

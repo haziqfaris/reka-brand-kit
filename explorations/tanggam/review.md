@@ -1,23 +1,36 @@
 # Tanggam review: for the owner
 
-Status: exploration complete, awaiting owner decisions · 7 December 2026
+Status: REKA-mail mark chosen (SIMPANG) and refined; two decisions left · 7 December 2026
 Gallery: `gallery.html` (open locally) or the published review link in the project thread.
 
 ## In one paragraph
 
 Minimal Cyberpunk stays REKA's identity. Tanggam becomes the construction language for new symbols: plates, one key, even gaps and at most one registration hole, cut on the 45-degree axis that the official Scalpel already uses. Fifteen original REKA-mail candidates were built from sixteen primitives, tested at 16 to 64 px on dark and light, and three are shortlisted. Nothing has been merged and the master is untouched.
 
-## Decisions needed
+## Update: REKA-mail is SIMPANG
+
+The owner chose SIMPANG (candidate 11) on 7 December 2026. It is refined in `reka-mail/` (built by `tools/mark.py` from `tools/simpang.py`):
+
+- **Kept:** the idea. One inbound channel, two outbound routes, three fitted parts around a junction.
+- **Fixed:** the round-2 version had knife-point corners at top and bottom right, and its wedge hole read as an eye (a fish head). The refined mark chamfers all four corners by 4u and moves the junction to the centre, so the two 45-degree seams cross the right-hand chamfers at right angles. Every corner is now 90 or 135 degrees. The hole is gone, so the mark needs no separate small build.
+- **Spec:** 24u grid, 20u live area; inbound channel 2.5u; outbound seams 2u; three parts, all separate at 16, 24 and 32 px; clear space a quarter of the mark's width; minimum 16 px (tile 24 px).
+- **Files:** `reka-mail-mark.svg` (currentColor) plus orange, ink, near-black, white and secondary-orange builds; dark, light and orange tiles; an OS-mask source; favicon; 8x8 pixel build; construction sheet; clear-space sheet; `spec.json`.
+- **Refinement path:** eleven variants (A to K) and a pixel test in the gallery's REKA-mail section, with why each was kept or dropped.
+- **Risk to watch:** the wedge plus channel can read as a "back" or "share" arrow at a glance. Test it in the product beside real UI icons.
+
+The icon family, illustrations L01 to L04 and the assembly motion now use SIMPANG.
+
+## Decisions needed (round 2, kept for the record)
 
 | # | Decision | Options | Recommendation | Blocks |
 |---|---|---|---|---|
-| 1 | REKA-mail mark | Any of the 15; shortlist PASAK, BILAH, LALUAN | **PASAK** | Refining the final mark, the icon family's mail tile |
+| 1 | REKA-mail mark | Any of the 15; shortlist PASAK, BILAH, LALUAN | Decided: **SIMPANG** (owner, 7 Dec) | Done |
 | 2 | Grammar v0.2 | Approve, adjust, or keep v0.1 | **Approve** (see `spec-draft.md`) | Integration into the guidelines |
 | 3 | Primitives vs the Motifs rule | Allow as a separate Tanggam kit; fold into Motifs; keep exploration-only | **Separate Tanggam kit** | Adding a guidelines section |
 
 Also open, not blocking: is REKA-mail a confirmed product, and which colour family does it take (REKA orange as placeholder)? Added to `guide/07-open-questions.md`.
 
-## Shortlist
+## Round-2 shortlist (superseded by the owner's choice)
 
 1. **01 PASAK (key).** The most Tanggam: a real joinery idea (the peg) told in two plates and a key. Its gap runs on the Scalpel axis, so it belongs to REKA without quoting the disc. Three parts, all separate at 16 px.
 2. **06 BILAH (blade).** The simplest and most legible: one plate, one 45-degree slot, one hole. Easiest to own at favicon size; least joinery story; test beside the master mark before choosing.
@@ -39,7 +52,7 @@ Min gap is the narrowest gap in the 16 px build. "Separate at 16 px" is the rast
 | 08 | KANCING (Clasp) | Link | 2 | 1.47 px | yes | 80% | Can read as a chart line | Draft |
 | 09 | LAPIS (Layer) | Layer | 2 | 1.33 px | yes | 68% | Close to a common copy icon | Draft |
 | 10 | ALIR (Flow) | Flow | 3 | 1.33 px | yes | 46% | Light weight (46% ink); close to stripe hatch | Draft |
-| 11 | SIMPANG (Junction) | Hub | 3 | 1.33 px | yes | 79% | Can read as a share or play arrow | Draft |
+| 11 | SIMPANG (Junction), chosen and refined | Hub | 3 | 1.33 px | yes | 79% | Can read as a share or play arrow | Draft |
 | 12 | JARI (Finger joint) | Link | 2 | 1.17 px | yes | 63% | Busy seam at 16 px | Draft |
 | 13 | SUSUN (Arrange) | Layer | 1 | 1.47 px | yes | 74% | Close to Meniscus hatch and the stripes | Draft |
 | 14 | KEPING (Piece) | Exchange | 2 | 1.57 px | yes | 86% | Plain; folded-corner reading | Draft |
@@ -49,6 +62,7 @@ Min gap is the narrowest gap in the 16 px build. "Separate at 16 px" is the rast
 | Status | Items |
 |---|---|
 | Canon (unchanged) | Master mark and its three forces, lambda wordmark, stripes, Seth Linton, colour tokens, Poppins and JetBrains Mono, chamfer 7/9/12 px, HUD and dot grid, motion principles |
+| Chosen, not yet in the kit | REKA-mail mark SIMPANG (`reka-mail/`) |
 | Draft (this branch) | Grammar v0.2, 16 primitives, 15 REKA-mail candidates, 8 icon family studies, 6 patterns, L01 to L04 illustrations, assembly motion, integration proposal |
 | Rejected | Envelopes, paper planes, R/M monograms, generic gradient SaaS marks, literal skull imagery, generated board logos and stripe approximations, the neon reference colour, any traced or copied reference form |
 

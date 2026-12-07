@@ -6,7 +6,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const store = {get(k, d) { try { return JSON.parse(localStorage.getItem('tg.' + k)) ?? d } catch (e) { return d } },
                set(k, v) { try { localStorage.setItem('tg.' + k, JSON.stringify(v)) } catch (e) {} }};
 const state = {filter: store.get('filter', 'All'), way: store.get('way', 'od'), grid: store.get('grid', false), small: store.get('small', false), cmp: store.get('cmp', [])};
-const META = ['All', 'Recommended', 'Exchange', 'Route', 'Hub', 'Flow', 'Layer', 'Link'];
+const META = ['All', 'Selected', 'Recommended', 'Exchange', 'Route', 'Hub', 'Flow', 'Layer', 'Link'];
 const px16 = u => (u * 16 / 24).toFixed(2);
 const gridSvg = '<svg class="gr" viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width=".05" opacity=".35">' +
   Array.from({length: 25}, (_, i) => `<path d="M${i} 0V24M0 ${i}H24"/>`).join('') +
@@ -19,7 +19,7 @@ function card(c) {
     <div class="stage" style="--bgc:${w.bg};--fgc:${w.fg};color:${w.fg}">
       <svg class="big" viewBox="0 0 24 24" role="img" aria-label="${c.name} candidate"><use href="#${s}${c.id}"/></svg>${gridSvg}
       <div class="ladder" aria-hidden="true">${[32, 24, 16].map(z => `<svg style="width:${z}px;height:${z}px" viewBox="0 0 24 24"><use href="#${z < 32 ? 's' : 'c'}${c.id}"/></svg>`).join('')}</div>
-      ${c.rec ? '<span class="rb st st-draft">Shortlist</span>' : ''}
+      ${c.sel ? '<span class="rb st st-canon">Selected</span>' : c.rec ? '<span class="rb st st-open">Round-2 shortlist</span>' : ''}
     </div>
     <div class="body">
       <h3><span class="id">${c.id}</span>${c.name}<span class="en">${c.en} · ${c.meta}</span></h3>
@@ -31,7 +31,7 @@ function card(c) {
 }
 
 function render() {
-  const list = CARDS.filter(c => state.filter === 'All' || (state.filter === 'Recommended' ? c.rec : c.meta === state.filter));
+  const list = CARDS.filter(c => state.filter === 'All' || (state.filter === 'Recommended' ? c.rec : state.filter === 'Selected' ? c.sel : c.meta === state.filter));
   $('#cards').innerHTML = list.map(card).join('');
   $('#none').hidden = list.length > 0;
   $$('#filters .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === state.filter));
@@ -79,7 +79,7 @@ function play(id) {
   s.addEventListener('animationend', function f(e) { if (e.target.closest('.pk') && e.animationName === 'keyCol') { s.classList.remove('go'); s.classList.add('done'); s.removeEventListener('animationend', f); } });
 }
 
-$('#filters').innerHTML = META.map(f => `<button class="chip" type="button" data-f="${f}">${f}</button>`).join('');
+$('#filters').innerHTML = META.map(f => `<button class="chip" type="button" data-f="${f}">${f === 'Recommended' ? 'Round-2 shortlist' : f}</button>`).join('');
 $('#way').innerHTML = WAYS.map(w => `<option value="${w.k}">${w.n}</option>`).join('');
 $('#way').value = state.way; $('#gridOn').checked = state.grid; $('#smallOn').checked = state.small;
 $('#filters').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; state.filter = b.dataset.f; store.set('filter', state.filter); render(); });

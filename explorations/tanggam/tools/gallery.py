@@ -22,6 +22,10 @@ LOCKUP = b64("assets/reka-lockup.svg")
 STRIPE = b64("assets/reka-pubstripe-tile.svg")
 SCALPEL = b64("assets/reka-scalpel.svg")
 esc = html.escape
+MK = json.load(open(os.path.join(ROOT, "reka-mail", "spec.json")))
+def inline(path):
+    s = open(os.path.join(ROOT, path)).read()
+    return s.replace("<svg ", '<svg class="inl" ', 1)
 
 # ------------------------------------------------------------------ symbols
 syms = []
@@ -33,22 +37,26 @@ for p in D["primitives"]:
 for i in D["icons"]:
     syms.append(f'<symbol id="i-{i["key"]}" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{i["d"]}"/></symbol>')
     syms.append(f'<symbol id="is-{i["key"]}" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{i["ds"]}"/></symbol>')
+syms.append(f'<symbol id="mk" viewBox="0 0 24 24"><path d="{MK["d"]}"/></symbol>')
+syms.append(f'<symbol id="mkp" viewBox="0 0 24 24"><path d="{MK["pixel_d"]}"/></symbol>')
+for v in MK["variants"]:
+    syms.append(f'<symbol id="v-{v["k"]}" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{v["d"]}"/></symbol>')
 SPRITE = '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + "".join(syms) + "</svg>"
 
 # pasak parts for the motion demo
 import sys
 sys.path.insert(0, HERE)
-from concepts import pasak
+from simpang import g1 as simpang_final
 from tg import fmt
 from shapely.geometry.polygon import orient
-pg = pasak()
-_ps = sorted(pg.pieces(), key=lambda p: p.area)
-key = _ps[0]
-plate_a, plate_b = sorted(_ps[1:], key=lambda p: p.centroid.x + p.centroid.y)
+_ps = simpang_final().pieces()
+key = max(_ps, key=lambda p: p.centroid.x)
+plate_a = min(_ps, key=lambda p: p.centroid.y)
+plate_b = max(_ps, key=lambda p: p.centroid.y)
 def pd(p):
     return "M" + "L".join(f"{fmt(x)} {fmt(y)}" for x, y in list(orient(p, 1).exterior.coords)[:-1]) + "Z"
-KEYD = pd(key) + "M10.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
-MOTION_SVG = f'''<svg class="asm" viewBox="-2 -2 28 28" role="img" aria-label="PASAK assembly: two plates and a key join">
+KEYD = pd(key)
+MOTION_SVG = f'''<svg class="asm" viewBox="-2 -2 28 28" role="img" aria-label="SIMPANG assembly: three plates join around a junction">
 <g class="pa"><path d="{pd(plate_a)}"/></g><g class="pb"><path d="{pd(plate_b)}"/></g>
 <g class="pk"><path fill-rule="evenodd" d="{KEYD}"/></g></svg>'''
 
@@ -108,7 +116,6 @@ RULES = [
 rule_rows = "".join(f'<tr><td>{a}</td><td>{b}</td><td><strong>{c}</strong></td><td>{d}</td></tr>' for a, b, c, d in RULES)
 
 DECISIONS = [
-    ("Choose a REKA-mail mark", "Pick one of PASAK, BILAH or LALUAN, or another candidate, to refine to a final mark.", "PASAK"),
     ("Approve grammar v0.2", "Accept the revised rules below (20u live area, three chamfer tiers, named gaps, small build).", "Approve"),
     ("Let Tanggam primitives into Motifs", "The guidelines say not to invent new motif primitives. Tanggam adds sixteen. Allow them as a named second kit?", "Allow, as a separate Tanggam kit"),
 ]
@@ -180,7 +187,30 @@ GRID_SVG = '''<svg class="gridsvg" viewBox="-1 -1 26 26" role="img" aria-label="
 <path d="M0 24L24 0" stroke="#FB9800" stroke-width=".07" opacity=".8"/>
 <g font-family="JetBrains Mono, monospace" font-size=".7" fill="currentColor" opacity=".8"><text x="2" y="1.4">LIVE 20U</text><text x="15.2" y="23.9">UI ICON 18U</text><text x="16.6" y="5.6" fill="#FB9800">45°</text></g></svg>'''
 
-CARDS = json.dumps([dict(id=c["id"], name=c["name"], en=c["en"], meta=c["metaphor"], why=c["why"], prov=c["prov"], rec=c["rec"],
+VNOTE = {
+    "A": ("As reviewed", "Knife-point corners at top and bottom right; the wedge hole reads as an eye (a fish head)."),
+    "B": ("Flat tip", "Major chamfers help, but the notch at the junction is fussy at 16 px."),
+    "C": ("Channel in, seams out", "Right corners still meet the seams at an acute angle."),
+    "D": ("Wedge as key", "Clean, but the hole still reads as an eye."),
+    "E": ("Asymmetric", "Loses the junction: reads as two plates, not a route."),
+    "F": ("Minimal fix", "Fewer points, same eye problem."),
+    "G": ("Final", "Octagonal plate; seams leave at 45 degrees and cross the chamfers at right angles, so no acute corners. No hole, so no eye and no separate small build."),
+    "H": ("Two holes", "Reads as a face."),
+    "I": ("Wedge hole", "Eye again."),
+    "J": ("All 2.5u", "Heavier and less crisp at 16 px."),
+    "K": ("Signature corner", "The hole becomes a bird's eye."),
+    "P": ("Pixel sampling", "Superseded by the sampled 8x8 build below."),
+}
+var_html = "".join(f'<li class="var cut7{" fin" if v["k"] == "G" else ""}"><svg viewBox="0 0 24 24"><use href="#v-{v["k"]}"/></svg><b>{v["k"]} {VNOTE[v["k"]][0]}</b><small>{VNOTE[v["k"]][1]}</small></li>' for v in MK["variants"])
+mk_ladder = "".join(f'<svg style="width:{s}px;height:{s}px" viewBox="0 0 24 24"><use href="#mk"/></svg>' for s in (128, 64, 48, 32, 24, 16))
+mk_tiles = (tile("mk", "#0B0B0C", "#FB9800") + tile("mk", "#F7F6F3", "#1D1D1D") + tile("mk", "#FB9800", "#0B0B0C")
+            + '<span class="osm"><svg viewBox="0 0 24 24"><rect width="24" height="24" fill="#0B0B0C"/><g transform="translate(4.8 4.8) scale(.6)" fill="#FB9800"><use href="#mk"/></g></svg></span>')
+mm = MK["metrics"]
+mk_spec = (f'<dl class="mkdl"><dt>Name</dt><dd>SIMPANG (junction)</dd><dt>Idea</dt><dd>{MK["meaning"]}</dd><dt>Grid</dt><dd>24u, 20u live area</dd>'
+           f'<dt>Corners</dt><dd>{MK["chamfer"]}</dd><dt>Gaps</dt><dd>Inbound channel 2.5u; outbound seams 2u at 45°</dd><dt>Junction</dt><dd>Centre, 12,12</dd>'
+           f'<dt>Exits</dt><dd>{MK["exits"]}</dd><dt>Holes</dt><dd>{MK["holes"]}</dd><dt>Parts</dt><dd>{MK["parts"]}; min gap {mm["min_gap"]}u ({mm["min_gap"]*16/24:.2f} px at 16 px); ink {round(mm["ink"]*100)}%</dd>'
+           f'<dt>Clear space</dt><dd>{MK["clear_space"]}</dd><dt>Minimum</dt><dd>{MK["min_size"]}</dd><dt>Files</dt><dd><code>reka-mail/</code>: mono, five colours, three tiles, OS source, favicon, pixel, construction, clear space</dd></dl>')
+CARDS = json.dumps([dict(id=c["id"], name=c["name"], en=c["en"], meta=c["metaphor"], why=c["why"], prov=c["prov"], rec=c["rec"], sel=c.get("sel", False),
                          m=c["m"], ms=c["ms"], file=c["file"], d=c["d"]) for c in D["candidates"]])
 
 css = open(os.path.join(HERE, "gallery.css")).read()
@@ -191,6 +221,8 @@ for k, v in {
     "STRIPE": STRIPE, "SCALPEL": SCALPEL, "MOTION": MOTION_SVG, "RECON": recon_rows, "RULES": rule_rows, "DECISIONS": dec_html,
     "VALID": val_html(), "PATTERNS": pat_html, "ILLS": ill_html, "PRIMS": prim_html, "ICONS": icon_html, "REC": rec_html,
     "MATRIX": matrix_rows, "WAYROWS": way_rows, "COUNTER": counter_html, "GRID": GRID_SVG,
+    "VARIANTS": var_html, "MKLADDER": mk_ladder, "MKTILES": mk_tiles, "MKSPEC": mk_spec,
+    "CONSTR": inline("reka-mail/reka-mail-construction.svg"), "CLEAR": inline("reka-mail/reka-mail-clearspace.svg"),
     "SHEET": PAT["stensil"], "DOCK": "".join(tile("i-" + i["key"], "#0B0B0C", "#FB9800", "dk48") for i in D["icons"]),
     "NCAND": str(len(D["candidates"])), "NPRIM": str(len(D["primitives"])),
 }.items():

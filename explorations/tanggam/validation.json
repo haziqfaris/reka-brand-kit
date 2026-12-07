@@ -2,7 +2,7 @@
  "summary": [
   {
    "check": "SVG files: well-formed XML (ElementTree and xmllint)",
-   "result": "81 of 81",
+   "result": "95 of 95",
    "ok": true,
    "detail": ""
   },
@@ -14,7 +14,7 @@
   },
   {
    "check": "Colours limited to REKA tokens (plus three flagged neutral faces in L03)",
-   "result": "12 colours, 0 off-palette",
+   "result": "14 colours, 0 off-palette",
    "ok": true,
    "detail": ""
   },
@@ -39,6 +39,18 @@
   {
    "check": "Shortlist (PASAK, BILAH, LALUAN) intact at 16 px",
    "result": "yes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "REKA-mail mark (SIMPANG, refined): all parts separate at 16, 24 and 32 px",
+   "result": "3/3/3 of 3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "REKA-mail mark: no acute corners (every corner 90 or 135 degrees)",
+   "result": "0 acute",
    "ok": true,
    "detail": ""
   },
@@ -98,7 +110,7 @@
   },
   {
    "check": "In-page links resolve",
-   "result": "80 links, 0 broken",
+   "result": "94 links, 0 broken",
    "ok": true,
    "detail": ""
   },
@@ -325,6 +337,26 @@
     "ok24": true
    }
   ],
+  "final_mark": {
+   "parts": 3,
+   "components": {
+    "16": 3,
+    "24": 3,
+    "32": 3
+   },
+   "metrics": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 7.0,
+    "ink": 0.749,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
   "contrast": [
    {
     "fg": "#FB9800",

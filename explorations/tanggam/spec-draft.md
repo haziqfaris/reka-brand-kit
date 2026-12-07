@@ -110,7 +110,7 @@ No gradients at any level. No mandatory wood or architecture: Warisan (heritage 
 
 ## 11. Motion
 
-Separate (start state, parts 3u apart along their own normal) then align (150 ms) then join (280 ms) then create (120 ms, key turns orange). Easing `cubic-bezier(.2,.85,.2,1)`. Transform and opacity only. Plays once on a trigger or on first view, never loops. Reduced motion shows the assembled end state. Demo: `motion-demo.html`.
+Separate (start state, parts 3u apart along their own normal) then align (150 ms) then join (280 ms) then create (120 ms: the assembled mark takes its colour). Easing `cubic-bezier(.2,.85,.2,1)`. Transform and opacity only. Plays once on a trigger or on first view, never loops. Reduced motion shows the assembled end state. Demo: `motion-demo.html`.
 
 ## 12. Patterns
 

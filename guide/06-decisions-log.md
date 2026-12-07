@@ -2,6 +2,11 @@
 
 Newest first. Earlier strategy changes: `reference/strategy/` (playbook v0.3, amendments, RECONCILIATION).
 
+## 7 December 2026: REKA-mail mark direction
+
+- **REKA-mail uses SIMPANG** (junction), candidate 11 of the Tanggam exploration. Owner: "Use Simpang for the REKA Email". Refined on branch `design/tanggam-creative-language` in `explorations/tanggam/reka-mail/`.
+- **Not yet in the kit:** `brand-guidelines.html`, `ai-docs/`, `tokens/` and `assets/` are unchanged until the Tanggam integration is approved (open questions 22 and 23). Whether REKA-mail is a confirmed product, and its colour family, stays open (question 24).
+
 ## 13 November 2026: states, tints and surface steps (tokens 1.1.0)
 
 - **The kit owns REKA's state colours** (error, success, warning, each with a tint and, for warning, an ink), light and dark, the orange tint and its ink, the light surface steps 1 to 4, an outline for controls, and three dark steps (sunken, surface 3, surface 4). Owner: "Do all", on open question 17 and its recommendation. Added to `brand-guidelines.html` (Color, "States, tints and surface steps"), `ai-docs/reka-colors.md` and `tokens/` 1.1.0.
