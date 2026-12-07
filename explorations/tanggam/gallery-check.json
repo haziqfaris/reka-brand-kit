@@ -1,0 +1,36 @@
+{
+ "widths": [
+  {
+   "width": 360,
+   "vw": 360,
+   "sw": 360,
+   "wide": 0,
+   "small": 0,
+   "ok": true
+  },
+  {
+   "width": 768,
+   "vw": 768,
+   "sw": 768,
+   "wide": 0,
+   "small": 0,
+   "ok": true
+  },
+  {
+   "width": 1280,
+   "vw": 1280,
+   "sw": 1280,
+   "wide": 0,
+   "small": 0,
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "interactions": {
+  "details": true,
+  "compareLimit": true,
+  "compare": 3,
+  "filterRecommended": 3,
+  "reducedMotionEndState": true
+ }
+}

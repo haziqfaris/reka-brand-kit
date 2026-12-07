@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Tanggam section for brand-guidelines.html</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0C;color:#F1F1F0;font:16px/1.58 Poppins,system-ui,sans-serif}
+.sec{max-width:1100px;margin:0 auto;padding:56px 20px;border-top:1px solid #26262C}
+.lab{font:500 .7rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#B9B9BD}
+h2{font-size:2rem;margin:.3em 0}p{color:#B9B9BD;max-width:68ch}
+.banner{background:#2A1E0B;color:#FFC46B;padding:12px 20px;font:500 .78rem 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+ul.g{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+ul.g li{background:#161618;padding:14px;display:flex;flex-direction:column;gap:2px;clip-path:polygon(7px 0,calc(100% - 7px) 0,100% 7px,100% calc(100% - 7px),calc(100% - 7px) 100%,7px 100%,0 calc(100% - 7px),0 7px)}
+ul.g b{font:600 .75rem 'JetBrains Mono',monospace;letter-spacing:.08em;margin-top:8px}ul.g span{font-size:.82rem;color:#B9B9BD}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{text-align:left;padding:10px;border-bottom:1px solid #26262C;vertical-align:top}th{font:500 .68rem 'JetBrains Mono',monospace;color:#8A8A90;text-transform:uppercase;letter-spacing:.1em}
+.wrap{overflow-x:auto}
+</style></head><body>
+<div class="banner">Preview of a proposed section. Not part of brand-guidelines.html until the owner approves.</div>
+<section class="sec" id="motifs-note"><span class="lab">05 · Graphic language · Motifs (one added sentence)</span>
+<p>For new symbols, build with Tanggam (below). For interface instrumentation, reuse these HUD primitives; don't invent new ones.</p></section>
+<section class="sec" id="tanggam"><span class="lab">05 · Graphic language · Tanggam construction</span>
+<h2>Tanggam: how REKA symbols are built</h2>
+<p>Tanggam is Malay joinery: parts that hold by how they fit. REKA uses it as the construction language for product glyphs, app icons, pictograms, patterns and explanatory illustration. It never applies to the master mark, the wordmark, the stripes or Seth, and it does not change the 7/9/12 px UI chamfers.</p>
+<div class="wrap"><table><thead><tr><th>Rule</th><th>Value</th></tr></thead><tbody>
+<tr><td>Grid</td><td>24 units; product glyphs live in 20u (2u inset), UI icons in 18u</td></tr>
+<tr><td>Angles</td><td>45 and 90 degrees; the rising diagonal of the Scalpel leads</td></tr>
+<tr><td>Parts</td><td>1 to 3 plates and at most one key</td></tr>
+<tr><td>Gaps</td><td>Clearance 1.5 to 2u, seam 2u, channel 2.5u; never under 1.5u</td></tr>
+<tr><td>Chamfers</td><td>2u minor, 4u major, 6u signature; two tiers per glyph at most</td></tr>
+<tr><td>Holes</td><td>r 1.1 to 1.5u, one 2.1u signature hole at most; removed at 16 and 24 px</td></tr>
+<tr><td>Colour</td><td>Mono first; orange on near-black; ink on light; never orange on light</td></tr>
+<tr><td>Levels</td><td>L01 flat (default), L02 wireframe, L03 matte spatial, L04 machined (sparingly)</td></tr>
+</tbody></table></div>
+<h3>Primitives</h3><ul class="g"><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 6L4 18L20 18L20 6Z"/></svg><b>BLOK</b><span>Block</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 6L4 20L14 20L20 14L20 8L16 4L6 4Z"/></svg><b>SERONG</b><span>Chamfer</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 20L20 20L20 4Z"/></svg><b>BAJI</b><span>Wedge</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M14 7L5 7L3 9L3 15L5 17L14 17L14 14.5L21 14.5L21 9.5L14 9.5Z"/></svg><b>PUTING</b><span>Tenon</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 20L17 20L20 17L20 7L17 4L4 4L4 9L12 9L12 15L4 15Z"/></svg><b>LUBANG</b><span>Socket</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 6L4 11L14 11L14 18L20 18L20 6Z"/></svg><b>KAIT</b><span>Hook</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M12 5L5 12L12 19L19 12ZM10.4 12a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"/></svg><b>PASAK</b><span>Key</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M20 9L20 4L4 4L4 9L9 9L6 20L18 20L15 9Z"/></svg><b>EKOR</b><span>Dovetail</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M20 20L20 4L13 4L13 20ZM4 4L4 20L11 20L11 4Z"/></svg><b>CELAH</b><span>Gap</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 18L20 18L20 6L4 6ZM18 13L13.5 13L13.5 11L18 11ZM10.5 13L6 13L6 11L10.5 11Z"/></svg><b>JAMBATAN</b><span>Bridge</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M2 10L2 14L22 14L22 10L18 10L16 8L10 8L8 10Z"/></svg><b>ALUR</b><span>Rail</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 6L4 18L20 18L20 6L14.25 6L12 9L9.75 6Z"/></svg><b>TAKUK</b><span>Notch</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 7L4 20L17 20L20 17L20 4L7 4ZM6.4 8a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0ZM14.4 16a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"/></svg><b>RUJUK</b><span>Registration hole</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M4 20L20 20L20 4L4 4ZM8.38 17.38L6.62 15.62L15.62 6.62L17.38 8.38Z"/></svg><b>CELAH SERONG</b><span>Slot</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M21 6L18 6L14 18L17 18ZM16 6L13 6L9 18L12 18ZM7 18L11 6L8 6L4 18Z"/></svg><b>GARIS</b><span>Hatch</span></li><li><svg viewBox="0 0 24 24" width="40" height="40" fill="#FB9800"><path fill-rule="evenodd" d="M9.5 17L14.5 17L14.5 12L9.5 12ZM9.5 17L4.5 17L4.5 22L9.5 22ZM14.5 17L14.5 22L19.5 22L19.5 17ZM19.5 9.5L19.5 4.5L14.5 4.5L14.5 9.5ZM9.5 9.5L9.5 4.5L4.5 4.5L4.5 9.5Z"/></svg><b>PIKSEL</b><span>Pixel module</span></li></ul></section>
+<section class="sec" id="motion-assembly"><span class="lab">05 · Graphic language · Motion (added under Reveal structure)</span>
+<p><b style="color:#F1F1F0">Assembly.</b> Separate, align (150 ms), join (280 ms), create (120 ms). Easing cubic-bezier(.2,.85,.2,1); transform and opacity only; plays once on a trigger; reduced motion shows the assembled state.</p></section>
+<section class="sec"><span class="lab">07 · Digital UI (one added line)</span><p>App tiles use the product-header cut (28% top-right). Platform masks such as rounded app icons are applied by the operating system, not authored by REKA.</p></section>
+</body></html>

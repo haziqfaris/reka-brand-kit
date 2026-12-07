@@ -1,0 +1,736 @@
+{
+ "candidates": [
+  {
+   "id": "01",
+   "name": "PASAK",
+   "en": "Key / peg",
+   "metaphor": "Link",
+   "why": "Two plates locked by one keyed piece on the diagonal. The pasak is the peg that holds a joint without glue: one message holding two parties together.",
+   "prov": "Plate 20u, chamfer 3 (tl, br). Diagonal gap 2u on the 45-degree axis shared with the official Scalpel. Key: diamond 9u, 1.5u clearance, 1.5r registration hole.",
+   "d": "M22 19L22 3.41L16.32 9.09L19.23 12L12 19.23L9.09 16.32L3.41 22L19 22ZM5 2L2 5L2 20.59L7.68 14.91L4.77 12L12 4.77L14.91 7.68L20.59 2ZM12 16.4L16.4 12L12 7.6L7.6 12ZM10.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z",
+   "ds": "M22 19L22 3.41L16.32 9.09L19.23 12L12 19.23L9.09 16.32L3.41 22L19 22ZM5 2L2 5L2 20.59L7.68 14.91L4.77 12L12 4.77L14.91 7.68L20.59 2ZM12 16.4L16.4 12L12 7.6L7.6 12Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 2.25,
+    "ink": 0.71,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 4.5,
+    "ink": 0.728,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-01-pasak.svg",
+   "rec": true
+  },
+  {
+   "id": "02",
+   "name": "LALUAN",
+   "en": "Route",
+   "metaphor": "Route",
+   "why": "A routed channel milled through a single plate: the path a message takes, shown as negative space.",
+   "prov": "Plate 20u, chamfer 4 (tl, br). Channel 2.5u, 90/45/90 route. Two 1.15r holes on the opposite diagonal.",
+   "d": "M2 22L18 22L22 18L22 16.25L15.48 16.25L8.48 9.25L2 9.25ZM22 2L6 2L2 6L2 6.75L9.52 6.75L16.52 13.75L22 13.75ZM17.35 5.5a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0ZM4.35 18.5a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z",
+   "ds": "M2 22L18 22L22 18L22 16.25L15.48 16.25L8.48 9.25L2 9.25ZM22 2L6 2L2 6L2 6.75L9.52 6.75L16.52 13.75L22 13.75Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 2.3,
+    "min_feature": 3.0,
+    "ink": 0.796,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 2.5,
+    "min_feature": 4.5,
+    "ink": 0.817,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-02-laluan.svg",
+   "rec": true
+  },
+  {
+   "id": "03",
+   "name": "EKOR",
+   "en": "Dovetail",
+   "metaphor": "Exchange",
+   "why": "A dovetail tenon seated in its socket: a fit that only works one way, like a reply to the right sender.",
+   "prov": "Left plate 7u with a dovetail of 5u neck widening to 10u, set below centre; 1.75u clearance; chamfers 4 and 2; two 1.15r holes.",
+   "d": "M22 4L20 2L10.75 2L10.75 9.57L16.75 7.57L16.75 20.93L10.75 18.93L10.75 22L18 22L22 18ZM6 2L2 6L2 20L4 22L9 22L9 16.5L15 18.5L15 10L9 12L9 2ZM4.35 7a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0ZM17.35 5.5a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z",
+   "ds": "M22 4L20 2L10.75 2L10.75 9.57L16.75 7.57L16.75 20.93L10.75 18.93L10.75 22L18 22L22 18ZM6 2L2 6L2 20L4 22L9 22L9 16.5L15 18.5L15 10L9 12L9 2Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 1.75,
+    "min_feature": 2.5,
+    "ink": 0.769,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 1.75,
+    "min_feature": 2.5,
+    "ink": 0.79,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-03-ekor.svg",
+   "rec": false
+  },
+  {
+   "id": "04",
+   "name": "TERIMA",
+   "en": "Receive",
+   "metaphor": "Exchange",
+   "why": "Mortise and tenon. One part opens, the other enters: send and receive as one assembly.",
+   "prov": "13u plate with a 6.5u mortise; L-frame 5u with a 3.5u tenon; 2u gaps, 1.5u clearance at the tenon end.",
+   "d": "M13.5 10L13.5 17L7 17L7 2L4 2L2 4L2 18L6 22L20 22L22 20L22 17L17 17L17 10ZM22 6L18 2L9 2L9 15L12 15L12 8.5L18.5 8.5L18.5 15L22 15Z",
+   "ds": "M13.5 10L13.5 17L7 17L7 2L4 2L2 4L2 18L6 22L20 22L22 20L22 17L17 17L17 10ZM22 6L18 2L9 2L9 15L12 15L12 8.5L18.5 8.5L18.5 15L22 15Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 1.5,
+    "min_feature": 2.75,
+    "ink": 0.766,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 1.5,
+    "min_feature": 2.75,
+    "ink": 0.766,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-04-terima.svg",
+   "rec": false
+  },
+  {
+   "id": "05",
+   "name": "SIMPUL",
+   "en": "Node",
+   "metaphor": "Hub",
+   "why": "Four plates converge on one keyed node: many inboxes, one exchange point.",
+   "prov": "Four identical 8u corner plates (rotated 90 degrees), 45-degree inner cuts, 7u diamond key, 3.2u clearance.",
+   "d": "M14 6L18 10L22 10L22 5L19 2L14 2ZM14 18L14 22L19 22L22 19L22 14L18 14ZM12 15.5L15.5 12L12 8.5L8.5 12ZM6 10L10 6L10 2L5 2L2 5L2 10ZM6 14L2 14L2 19L5 22L10 22L10 18Z",
+   "ds": "M14 6L18 10L22 10L22 5L19 2L14 2ZM14 18L14 22L19 22L22 19L22 14L18 14ZM12 15.5L15.5 12L12 8.5L8.5 12ZM6 10L10 6L10 2L5 2L2 5L2 10ZM6 14L2 14L2 19L5 22L10 22L10 18Z",
+   "m": {
+    "pieces": 5,
+    "min_gap": 3.18,
+    "min_feature": 4.75,
+    "ink": 0.576,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 5,
+    "min_gap": 3.18,
+    "min_feature": 4.75,
+    "ink": 0.576,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-05-simpul.svg",
+   "rec": false
+  },
+  {
+   "id": "06",
+   "name": "BILAH",
+   "en": "Blade",
+   "metaphor": "Route",
+   "why": "A single plate pierced by a 45-degree slot and one registration hole. The slot runs on the Scalpel axis: discovery, delivered.",
+   "prov": "Plate 20u, chamfer 6 (tr, bl), slot 2.5u x 14u with bridges, 2.1r hole. Fewest parts of the set.",
+   "d": "M2 16L8 22L22 22L22 8L16 2L2 2ZM7.88 17.88L6.12 16.12L16.12 6.12L17.88 7.88ZM5.4 7.5a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0 -4.2 0Z",
+   "ds": "M2 16L8 22L22 22L22 8L16 2L2 2ZM7.88 17.88L6.12 16.12L16.12 6.12L17.88 7.88Z",
+   "m": {
+    "pieces": 1,
+    "min_gap": 2.5,
+    "min_feature": 2.75,
+    "ink": 0.787,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 1,
+    "min_gap": 2.5,
+    "min_feature": 2.75,
+    "ink": 0.822,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-06-bilah.svg",
+   "rec": true
+  },
+  {
+   "id": "07",
+   "name": "TUKAR",
+   "en": "Exchange",
+   "metaphor": "Exchange",
+   "why": "Two identical L-plates turned 180 degrees: equal parties, an S-shaped channel of exchange between them.",
+   "prov": "Revision of glyph-study 01: L-plate 20x11u, legs 6u and 8u, 180-degree symmetry, 1.1r holes.",
+   "d": "M2 13L10 13L10 8L22 8L22 2L5 2L2 5ZM22 11L14 11L14 16L2 16L2 22L19 22L22 19ZM4.4 5.5a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM17.4 18.5a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0Z",
+   "ds": "M2 13L10 13L10 8L22 8L22 2L5 2L2 5ZM22 11L14 11L14 16L2 16L2 22L19 22L22 19Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 2.2,
+    "min_feature": 3.0,
+    "ink": 0.758,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 3.0,
+    "min_feature": 5.75,
+    "ink": 0.777,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-07-tukar.svg",
+   "rec": false
+  },
+  {
+   "id": "08",
+   "name": "KANCING",
+   "en": "Clasp",
+   "metaphor": "Link",
+   "why": "Two halves of one plate whose teeth only close one way: a clasp that holds a conversation shut until it is opened.",
+   "prov": "Plate 20u chamfer 4 (tl, br); 2.2u seam of 45-degree teeth, 5u pitch; two 1.15r holes.",
+   "d": "M2 22L18 22L22 18L22 11.1L19.46 11.1L14 16.56L9 11.56L4.46 16.1L2 16.1ZM22 2L6 2L2 6L2 13.9L3.54 13.9L9 8.44L14 13.44L18.54 8.9L22 8.9ZM17.35 18.2a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0ZM4.35 5.8a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z",
+   "ds": "M2 22L18 22L22 18L22 11.1L19.46 11.1L14 16.56L9 11.56L4.46 16.1L2 16.1ZM22 2L6 2L2 6L2 13.9L3.54 13.9L9 8.44L14 13.44L18.54 8.9L22 8.9Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 2.2,
+    "min_feature": 4.0,
+    "ink": 0.795,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 2.2,
+    "min_feature": 6.5,
+    "ink": 0.816,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-08-kancing.svg",
+   "rec": false
+  },
+  {
+   "id": "09",
+   "name": "LAPIS",
+   "en": "Layer",
+   "metaphor": "Layer",
+   "why": "A plate in front of a plate: context stacked behind the current message.",
+   "prov": "Back L 14u with 4u leg, front plate 14u chamfer 4 br, 2u gap, 1.4r hole at the shared centre.",
+   "d": "M8 22L18 22L22 18L22 8L8 8ZM5 2L2 5L2 16L6 16L6 6L16 6L16 2ZM10.6 12a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0Z",
+   "ds": "M8 22L18 22L22 18L22 8L8 8ZM5 2L2 5L2 16L6 16L6 6L16 6L16 2Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 2.0,
+    "min_feature": 3.5,
+    "ink": 0.683,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 2.0,
+    "min_feature": 3.75,
+    "ink": 0.699,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-09-lapis.svg",
+   "rec": false
+  },
+  {
+   "id": "10",
+   "name": "ALIR",
+   "en": "Flow",
+   "metaphor": "Flow",
+   "why": "Three plates leaning on the 45-degree axis, each longer than the last: directed progression.",
+   "prov": "Rows 5.33u with 2u gaps; parallelogram lean 45 degrees; lengths 8, 11.5, 14.7u. Echoes the public-stripe hatch.",
+   "d": "M16.67 22L22 16.67L7.33 16.67L2 22ZM13.5 14.67L18.83 9.33L7.33 9.33L2 14.67ZM2 7.33L10 7.33L15.33 2L7.33 2Z",
+   "ds": "M16.67 22L22 16.67L7.33 16.67L2 22ZM13.5 14.67L18.83 9.33L7.33 9.33L2 14.67ZM2 7.33L10 7.33L15.33 2L7.33 2Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 5.25,
+    "ink": 0.456,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 5.25,
+    "ink": 0.456,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-10-alir.svg",
+   "rec": false
+  },
+  {
+   "id": "11",
+   "name": "SIMPANG",
+   "en": "Junction",
+   "metaphor": "Hub",
+   "why": "A plate split at a Y junction: one inbound path, two outbound, a wedge in the middle.",
+   "prov": "Plate 20u, chamfer 3 (tl, bl), Y gap 2u from mid-left to both right corners, 1.15r hole in the wedge.",
+   "d": "M22 22L22 2L21.41 2L11.41 12L21.41 22ZM2 19L5 22L18.59 22L9.59 13L2 13ZM5 2L2 5L2 11L9.59 11L18.59 2ZM17.45 12a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z",
+   "ds": "M22 22L22 2L21.41 2L11.41 12L21.41 22ZM2 19L5 22L18.59 22L9.59 13L2 13ZM5 2L2 5L2 11L9.59 11L18.59 2Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 5.0,
+    "ink": 0.79,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 8.75,
+    "ink": 0.801,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-11-simpang.svg",
+   "rec": false
+  },
+  {
+   "id": "12",
+   "name": "JARI",
+   "en": "Finger joint",
+   "metaphor": "Link",
+   "why": "A finger joint: two plates meshed along a stepped seam, the strongest ordinary join in the workshop.",
+   "prov": "Plate 20x16u, chamfer 4 (tl, br), stepped seam 1.75u, two 1.1r holes.",
+   "d": "M18 20L22 16L22 4L11.88 4L11.88 7.12L14.88 7.12L14.88 12.88L10.88 12.88L10.88 15.12L13.88 15.12L13.88 20ZM6 4L2 8L2 20L12.12 20L12.12 16.88L9.12 16.88L9.12 11.12L13.12 11.12L13.12 8.88L10.12 8.88L10.12 4ZM4.5 15.8a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0ZM17.3 8.2a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0 -2.2 0Z",
+   "ds": "M18 20L22 16L22 4L11.88 4L11.88 7.12L14.88 7.12L14.88 12.88L10.88 12.88L10.88 15.12L13.88 15.12L13.88 20ZM6 4L2 8L2 20L12.12 20L12.12 16.88L9.12 16.88L9.12 11.12L13.12 11.12L13.12 8.88L10.12 8.88L10.12 4Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 1.75,
+    "min_feature": 2.0,
+    "ink": 0.627,
+    "bounds": [
+     2.0,
+     4.0,
+     22.0,
+     20.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 1.75,
+    "min_feature": 2.0,
+    "ink": 0.646,
+    "bounds": [
+     2.0,
+     4.0,
+     22.0,
+     20.0
+    ]
+   },
+   "file": "candidates/rm-12-jari.svg",
+   "rec": false
+  },
+  {
+   "id": "13",
+   "name": "SUSUN",
+   "en": "Arrange",
+   "metaphor": "Layer",
+   "why": "Three slots on the 45-degree axis inside one plate: messages put in order. A cousin of the Meniscus hatch.",
+   "prov": "Plate 20u, chamfer 5 (tl, br), three 2.2u slots of 11.3u, 12.7u and 11.3u.",
+   "d": "M2 22L17 22L22 17L22 2L7 2L2 7ZM18.72 10.72L20.28 12.28L12.28 20.28L10.72 18.72ZM15.72 6.72L17.28 8.28L8.28 17.28L6.72 15.72ZM13.28 5.28L5.28 13.28L3.72 11.72L11.72 3.72Z",
+   "ds": "M2 22L17 22L22 17L22 2L7 2L2 7ZM18.72 10.72L20.28 12.28L12.28 20.28L10.72 18.72ZM15.72 6.72L17.28 8.28L8.28 17.28L6.72 15.72ZM13.28 5.28L5.28 13.28L3.72 11.72L11.72 3.72Z",
+   "m": {
+    "pieces": 1,
+    "min_gap": 2.2,
+    "min_feature": 2.5,
+    "ink": 0.743,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 1,
+    "min_gap": 2.2,
+    "min_feature": 2.5,
+    "ink": 0.743,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-13-susun.svg",
+   "rec": false
+  },
+  {
+   "id": "14",
+   "name": "KEPING",
+   "en": "Piece",
+   "metaphor": "Exchange",
+   "why": "A big plate and a small wedge that completes it: the part that was missing arrives.",
+   "prov": "Plate 20u chamfer 4 tl; 8.5u wedge removed with 2u clearance; three 1.15r holes.",
+   "d": "M2 6L2 22L10.17 22L22 10.17L22 2L6 2ZM22 22L22 13.5L13.5 22ZM4.65 5.8a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0ZM17.05 5.8a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0ZM4.65 18.2a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z",
+   "ds": "M2 6L2 22L10.17 22L22 10.17L22 2L6 2ZM22 22L22 13.5L13.5 22Z",
+   "m": {
+    "pieces": 2,
+    "min_gap": 2.3,
+    "min_feature": 3.25,
+    "ink": 0.864,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 2,
+    "min_gap": 2.35,
+    "min_feature": 4.75,
+    "ink": 0.895,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-14-keping.svg",
+   "rec": false
+  },
+  {
+   "id": "15",
+   "name": "PIKSEL",
+   "en": "Pixel",
+   "metaphor": "Exchange",
+   "why": "Two pixel brackets pass a 2x2 packet between them. Built for LED, loader and 16px use.",
+   "prov": "8x8 pixel matrix in the 20u live area (2.5u modules), 1-module gaps.",
+   "d": "M7 22L22 22L22 9.5L17 9.5L17 17L7 17ZM2 14.5L7 14.5L7 7L17 7L17 2L2 2ZM14.5 14.5L14.5 9.5L9.5 9.5L9.5 14.5Z",
+   "ds": "M7 22L22 22L22 9.5L17 9.5L17 17L7 17ZM2 14.5L7 14.5L7 7L17 7L17 2L2 2ZM14.5 14.5L14.5 9.5L9.5 9.5L9.5 14.5Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.5,
+    "min_feature": 4.75,
+    "ink": 0.625,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "ms": {
+    "pieces": 3,
+    "min_gap": 2.5,
+    "min_feature": 4.75,
+    "ink": 0.625,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   },
+   "file": "candidates/rm-15-piksel.svg",
+   "rec": false
+  }
+ ],
+ "primitives": [
+  {
+   "name": "BLOK",
+   "en": "Block",
+   "rule": "The base plate. Rectangle, optionally chamfered.",
+   "d": "M4 6L4 18L20 18L20 6Z",
+   "file": "primitives/blok.svg"
+  },
+  {
+   "name": "SERONG",
+   "en": "Chamfer",
+   "rule": "45-degree corner cut: 2u minor, 4u major, 6u signature.",
+   "d": "M4 6L4 20L14 20L20 14L20 8L16 4L6 4Z",
+   "file": "primitives/serong.svg"
+  },
+  {
+   "name": "BAJI",
+   "en": "Wedge",
+   "rule": "Right-angle triangle on the 45-degree axis.",
+   "d": "M4 20L20 20L20 4Z",
+   "file": "primitives/baji.svg"
+  },
+  {
+   "name": "PUTING",
+   "en": "Tenon",
+   "rule": "A tongue that enters a socket.",
+   "d": "M14 7L5 7L3 9L3 15L5 17L14 17L14 14.5L21 14.5L21 9.5L14 9.5Z",
+   "file": "primitives/puting.svg"
+  },
+  {
+   "name": "LUBANG",
+   "en": "Socket",
+   "rule": "The opening a tenon enters.",
+   "d": "M4 20L17 20L20 17L20 7L17 4L4 4L4 9L12 9L12 15L4 15Z",
+   "file": "primitives/lubang.svg"
+  },
+  {
+   "name": "KAIT",
+   "en": "Hook",
+   "rule": "A bar that turns back on itself.",
+   "d": "M4 6L4 11L14 11L14 18L20 18L20 6Z",
+   "file": "primitives/kait.svg"
+  },
+  {
+   "name": "PASAK",
+   "en": "Key",
+   "rule": "A small piece that locks two others.",
+   "d": "M12 5L5 12L12 19L19 12ZM10.4 12a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z",
+   "file": "primitives/pasak.svg"
+  },
+  {
+   "name": "EKOR",
+   "en": "Dovetail",
+   "rule": "A tenon that widens: locks in one direction.",
+   "d": "M20 9L20 4L4 4L4 9L9 9L6 20L18 20L15 9Z",
+   "file": "primitives/ekor.svg"
+  },
+  {
+   "name": "CELAH",
+   "en": "Gap",
+   "rule": "The stencil gap: 2u standard, 1.5u clearance, 2.5u channel.",
+   "d": "M20 20L20 4L13 4L13 20ZM4 4L4 20L11 20L11 4Z",
+   "file": "primitives/celah.svg"
+  },
+  {
+   "name": "JAMBATAN",
+   "en": "Bridge",
+   "rule": "Material left in a slot so the plate stays one piece.",
+   "d": "M4 18L20 18L20 6L4 6ZM18 13L13.5 13L13.5 11L18 11ZM10.5 13L6 13L6 11L10.5 11Z",
+   "file": "primitives/jambatan.svg"
+  },
+  {
+   "name": "ALUR",
+   "en": "Rail",
+   "rule": "A long, notched bar for edges and dividers.",
+   "d": "M2 10L2 14L22 14L22 10L18 10L16 8L10 8L8 10Z",
+   "file": "primitives/alur.svg"
+  },
+  {
+   "name": "TAKUK",
+   "en": "Notch",
+   "rule": "A 45-degree bite that marks alignment.",
+   "d": "M4 6L4 18L20 18L20 6L14.25 6L12 9L9.75 6Z",
+   "file": "primitives/takuk.svg"
+  },
+  {
+   "name": "RUJUK",
+   "en": "Registration hole",
+   "rule": "The only curve: a hole that says where parts align.",
+   "d": "M4 7L4 20L17 20L20 17L20 4L7 4ZM6.4 8a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0ZM14.4 16a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z",
+   "file": "primitives/rujuk.svg"
+  },
+  {
+   "name": "CELAH SERONG",
+   "en": "Slot",
+   "rule": "A 45-degree slot with bridges, on the Scalpel axis.",
+   "d": "M4 20L20 20L20 4L4 4ZM8.38 17.38L6.62 15.62L15.62 6.62L17.38 8.38Z",
+   "file": "primitives/celah-serong.svg"
+  },
+  {
+   "name": "GARIS",
+   "en": "Hatch",
+   "rule": "Parallel 45-degree bars, from the public stripe.",
+   "d": "M21 6L18 6L14 18L17 18ZM16 6L13 6L9 18L12 18ZM7 18L11 6L8 6L4 18Z",
+   "file": "primitives/garis.svg"
+  },
+  {
+   "name": "PIKSEL",
+   "en": "Pixel module",
+   "rule": "2.5u module for pixel glyphs (8x8 in the live area).",
+   "d": "M9.5 17L14.5 17L14.5 12L9.5 12ZM9.5 17L4.5 17L4.5 22L9.5 22ZM14.5 17L14.5 22L19.5 22L19.5 17ZM19.5 9.5L19.5 4.5L14.5 4.5L14.5 9.5ZM9.5 9.5L9.5 4.5L4.5 4.5L4.5 9.5Z",
+   "file": "primitives/piksel.svg"
+  }
+ ],
+ "icons": [
+  {
+   "key": "mail",
+   "label": "Mail",
+   "d": "M22 19L22 3.41L16.32 9.09L19.23 12L12 19.23L9.09 16.32L3.41 22L19 22ZM5 2L2 5L2 20.59L7.68 14.91L4.77 12L12 4.77L14.91 7.68L20.59 2ZM12 16.4L16.4 12L12 7.6L7.6 12ZM10.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z",
+   "ds": "M22 19L22 3.41L16.32 9.09L19.23 12L12 19.23L9.09 16.32L3.41 22L19 22ZM5 2L2 5L2 20.59L7.68 14.91L4.77 12L12 4.77L14.91 7.68L20.59 2ZM12 16.4L16.4 12L12 7.6L7.6 12Z",
+   "file": "icons/mail.svg"
+  },
+  {
+   "key": "drive",
+   "label": "Drive",
+   "d": "M3 7.67L21 7.67L21 3L5 3L3 5ZM19 21.01L21 19.01L21 16.34L3 16.34L3 21.01ZM21 14.34L21 9.67L3 9.67L3 14.34ZM16.5 12.33a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z",
+   "ds": "M3 7.67L21 7.67L21 3L5 3L3 5ZM19 21.01L21 19.01L21 16.34L3 16.34L3 21.01ZM21 14.34L21 9.67L3 9.67L3 14.34Z",
+   "file": "icons/drive.svg"
+  },
+  {
+   "key": "docs",
+   "label": "Docs",
+   "d": "M4 22L20 22L20 8L14 2L4 2ZM17 10L17 12L7 12L7 10ZM17 14.5L17 16.5L7 16.5L7 14.5ZM11.5 7.5L7 7.5L7 5.5L11.5 5.5Z",
+   "ds": "M4 22L20 22L20 8L14 2L4 2ZM17 10L17 12L7 12L7 10ZM17 14.5L17 16.5L7 16.5L7 14.5ZM11.5 7.5L7 7.5L7 5.5L11.5 5.5Z",
+   "file": "icons/docs.svg"
+  },
+  {
+   "key": "calendar",
+   "label": "Calendar",
+   "d": "M21 3L16 3L16 8L21 8ZM21 9.5L16 9.5L16 14.5L21 14.5ZM21 16L16 16L16 21L19.5 21L21 19.5ZM9.5 16L9.5 21L14.5 21L14.5 16ZM14.5 3L9.5 3L9.5 8L14.5 8ZM14.5 12L12 9.5L9.5 12L12 14.5ZM8 3L4.5 3L3 4.5L3 8L8 8ZM8 9.5L3 9.5L3 14.5L8 14.5ZM8 16L3 16L3 21L8 21Z",
+   "ds": "M21 3L16 3L16 8L21 8ZM21 9.5L16 9.5L16 14.5L21 14.5ZM21 16L16 16L16 21L19.5 21L21 19.5ZM9.5 16L9.5 21L14.5 21L14.5 16ZM14.5 3L9.5 3L9.5 8L14.5 8ZM14.5 12L12 9.5L9.5 12L12 14.5ZM8 3L4.5 3L3 4.5L3 8L8 8ZM8 9.5L3 9.5L3 14.5L8 14.5ZM8 16L3 16L3 21L8 21Z",
+   "file": "icons/calendar.svg"
+  },
+  {
+   "key": "chat",
+   "label": "Chat",
+   "d": "M18 15L8 15L8 17L16 17L19 20L19 17L22 17L22 8L18 8ZM2 13L5 13L5 16L8 13L16 13L16 4L2 4Z",
+   "ds": "M18 15L8 15L8 17L16 17L19 20L19 17L22 17L22 8L18 8ZM2 13L5 13L5 16L8 13L16 13L16 4L2 4Z",
+   "file": "icons/chat.svg"
+  },
+  {
+   "key": "tasks",
+   "label": "Tasks",
+   "d": "M21 3L9 3L9 7L21 7ZM21 14L21 10L9 10L9 14ZM21 17L9 17L9 21L21 21ZM5 10L3 12L5 14L7 12ZM7 7L7 3L4.5 3L3 4.5L3 7ZM7 17L3 17L3 21L7 21Z",
+   "ds": "M21 3L9 3L9 7L21 7ZM21 14L21 10L9 10L9 14ZM21 17L9 17L9 21L21 21ZM5 10L3 12L5 14L7 12ZM7 7L7 3L4.5 3L3 4.5L3 7ZM7 17L3 17L3 21L7 21Z",
+   "file": "icons/tasks.svg"
+  },
+  {
+   "key": "meet",
+   "label": "Meet",
+   "d": "M22 18L22 6L16 12ZM2 16L5 19L14 19L14 5L5 5L2 8ZM5.8 12a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z",
+   "ds": "M22 18L22 6L16 12ZM2 16L5 19L14 19L14 5L5 5L2 8Z",
+   "file": "icons/meet.svg"
+  },
+  {
+   "key": "hub",
+   "label": "Hub",
+   "d": "M13.5 10.5L21 10.5L21 6L18 3L13.5 3ZM13.5 13.5L13.5 21L18 21L21 18L21 13.5ZM10.5 10.5L10.5 3L6 3L3 6L3 10.5ZM10.5 13.5L3 13.5L3 18L6 21L10.5 21Z",
+   "ds": "M13.5 10.5L21 10.5L21 6L18 3L13.5 3ZM13.5 13.5L13.5 21L18 21L21 18L21 13.5ZM10.5 10.5L10.5 3L6 3L3 6L3 10.5ZM10.5 13.5L3 13.5L3 18L6 21L10.5 21Z",
+   "file": "icons/hub.svg"
+  }
+ ],
+ "recommended": [
+  "01",
+  "06",
+  "02"
+ ],
+ "patterns": {
+  "plat": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\" width=\"240\" height=\"240\" role=\"img\" aria-label=\"Tanggam pattern: plate tessellation (draft)\"><title>Tanggam pattern: plate tessellation (draft)</title><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" opacity=\".22\"><path d=\"M0.5 0.5L82.5 0.5L94.5 12.5L94.5 54.5L0.5 54.5Z\"/><path d=\"M110.5 0.5L234.5 0.5L234.5 42.5L222.5 54.5L110.5 54.5Z\"/><path d=\"M0.5 70.5L54.5 70.5L54.5 164.5L12.5 164.5L0.5 152.5Z\"/><path d=\"M70.5 82.5L82.5 70.5L164.5 70.5L164.5 114.5L70.5 114.5Z\"/><path d=\"M70.5 130.5L164.5 130.5L164.5 152.5L152.5 164.5L70.5 164.5Z\"/><path d=\"M180.5 70.5L222.5 70.5L234.5 82.5L234.5 234.5L180.5 234.5Z\"/><path d=\"M0.5 192.5L12.5 180.5L104.5 180.5L104.5 234.5L0.5 234.5Z\"/><path d=\"M120.5 180.5L164.5 180.5L164.5 234.5L132.5 234.5L120.5 222.5Z\"/></g><g fill=\"currentColor\" opacity=\".35\"><circle cx=\"10\" cy=\"10\" r=\"2.5\"/><circle cx=\"224\" cy=\"220\" r=\"2.5\"/><circle cx=\"84\" cy=\"84\" r=\"2.5\"/></g><path fill=\"#FB9800\" d=\"M120 26H200L214 40V54H120Z\" opacity=\".9\"/></svg>\n",
+  "alur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 24\" width=\"480\" height=\"24\" role=\"img\" aria-label=\"Tanggam pattern: seam rail band (draft)\"><title>Tanggam pattern: seam rail band (draft)</title><g fill=\"currentColor\"><path d=\"M0 10H60L66 4H150L156 10H230L236 4H300L306 10H480V20H0Z\" opacity=\".55\"/><circle cx=\"20\" cy=\"15\" r=\"2\" fill=\"#0B0B0C\"/><circle cx=\"110\" cy=\"15\" r=\"2\" fill=\"#0B0B0C\"/><circle cx=\"270\" cy=\"15\" r=\"2\" fill=\"#0B0B0C\"/><circle cx=\"400\" cy=\"15\" r=\"2\" fill=\"#0B0B0C\"/></g><path fill=\"#FB9800\" d=\"M330 10H372L366 20H324Z\"/></svg>\n",
+  "garis": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 24\" width=\"240\" height=\"24\" role=\"img\" aria-label=\"Tanggam pattern: stencil hatch module (draft, secondary to official stripes)\"><title>Tanggam pattern: stencil hatch module (draft, secondary to official stripes)</title><g fill=\"currentColor\" opacity=\".6\"><path d=\"M0 24L10 0H18L8 24Z\"/><path d=\"M14 24L24 0H32L22 24Z\"/><path d=\"M28 24L38 0H46L36 24Z\"/><path d=\"M42 24L52 0H60L50 24Z\"/><path d=\"M56 24L66 0H74L64 24Z\"/><path d=\"M70 24L80 0H88L78 24Z\"/></g><path fill=\"currentColor\" opacity=\".6\" d=\"M100 0H184L194 12L184 24H100Z\"/><path fill=\"#FB9800\" d=\"M204 0H236L226 24H194Z\"/></svg>\n",
+  "rujuk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" role=\"img\" aria-label=\"Tanggam pattern: registration grid (draft)\"><title>Tanggam pattern: registration grid (draft)</title><g fill=\"currentColor\" opacity=\".18\"><circle cx=\"10\" cy=\"10\" r=\"1\"/><circle cx=\"10\" cy=\"30\" r=\"1\"/><circle cx=\"10\" cy=\"50\" r=\"1\"/><circle cx=\"10\" cy=\"70\" r=\"1\"/><circle cx=\"10\" cy=\"90\" r=\"1\"/><circle cx=\"10\" cy=\"110\" r=\"1\"/><circle cx=\"10\" cy=\"130\" r=\"1\"/><circle cx=\"10\" cy=\"150\" r=\"1\"/><circle cx=\"10\" cy=\"170\" r=\"1\"/><circle cx=\"10\" cy=\"190\" r=\"1\"/><circle cx=\"30\" cy=\"10\" r=\"1\"/><circle cx=\"30\" cy=\"30\" r=\"1\"/><circle cx=\"30\" cy=\"50\" r=\"1\"/><circle cx=\"30\" cy=\"70\" r=\"1\"/><circle cx=\"30\" cy=\"90\" r=\"1\"/><circle cx=\"30\" cy=\"110\" r=\"1\"/><circle cx=\"30\" cy=\"130\" r=\"1\"/><circle cx=\"30\" cy=\"150\" r=\"1\"/><circle cx=\"30\" cy=\"170\" r=\"1\"/><circle cx=\"30\" cy=\"190\" r=\"1\"/><circle cx=\"50\" cy=\"10\" r=\"1\"/><circle cx=\"50\" cy=\"30\" r=\"1\"/><circle cx=\"50\" cy=\"50\" r=\"1\"/><circle cx=\"50\" cy=\"70\" r=\"1\"/><circle cx=\"50\" cy=\"90\" r=\"1\"/><circle cx=\"50\" cy=\"110\" r=\"1\"/><circle cx=\"50\" cy=\"130\" r=\"1\"/><circle cx=\"50\" cy=\"150\" r=\"1\"/><circle cx=\"50\" cy=\"170\" r=\"1\"/><circle cx=\"50\" cy=\"190\" r=\"1\"/><circle cx=\"70\" cy=\"10\" r=\"1\"/><circle cx=\"70\" cy=\"30\" r=\"1\"/><circle cx=\"70\" cy=\"50\" r=\"1\"/><circle cx=\"70\" cy=\"70\" r=\"1\"/><circle cx=\"70\" cy=\"90\" r=\"1\"/><circle cx=\"70\" cy=\"110\" r=\"1\"/><circle cx=\"70\" cy=\"130\" r=\"1\"/><circle cx=\"70\" cy=\"150\" r=\"1\"/><circle cx=\"70\" cy=\"170\" r=\"1\"/><circle cx=\"70\" cy=\"190\" r=\"1\"/><circle cx=\"90\" cy=\"10\" r=\"1\"/><circle cx=\"90\" cy=\"30\" r=\"1\"/><circle cx=\"90\" cy=\"50\" r=\"1\"/><circle cx=\"90\" cy=\"70\" r=\"1\"/><circle cx=\"90\" cy=\"90\" r=\"1\"/><circle cx=\"90\" cy=\"110\" r=\"1\"/><circle cx=\"90\" cy=\"130\" r=\"1\"/><circle cx=\"90\" cy=\"150\" r=\"1\"/><circle cx=\"90\" cy=\"170\" r=\"1\"/><circle cx=\"90\" cy=\"190\" r=\"1\"/><circle cx=\"110\" cy=\"10\" r=\"1\"/><circle cx=\"110\" cy=\"30\" r=\"1\"/><circle cx=\"110\" cy=\"50\" r=\"1\"/><circle cx=\"110\" cy=\"70\" r=\"1\"/><circle cx=\"110\" cy=\"90\" r=\"1\"/><circle cx=\"110\" cy=\"110\" r=\"1\"/><circle cx=\"110\" cy=\"130\" r=\"1\"/><circle cx=\"110\" cy=\"150\" r=\"1\"/><circle cx=\"110\" cy=\"170\" r=\"1\"/><circle cx=\"110\" cy=\"190\" r=\"1\"/><circle cx=\"130\" cy=\"10\" r=\"1\"/><circle cx=\"130\" cy=\"30\" r=\"1\"/><circle cx=\"130\" cy=\"50\" r=\"1\"/><circle cx=\"130\" cy=\"70\" r=\"1\"/><circle cx=\"130\" cy=\"90\" r=\"1\"/><circle cx=\"130\" cy=\"110\" r=\"1\"/><circle cx=\"130\" cy=\"130\" r=\"1\"/><circle cx=\"130\" cy=\"150\" r=\"1\"/><circle cx=\"130\" cy=\"170\" r=\"1\"/><circle cx=\"130\" cy=\"190\" r=\"1\"/><circle cx=\"150\" cy=\"10\" r=\"1\"/><circle cx=\"150\" cy=\"30\" r=\"1\"/><circle cx=\"150\" cy=\"50\" r=\"1\"/><circle cx=\"150\" cy=\"70\" r=\"1\"/><circle cx=\"150\" cy=\"90\" r=\"1\"/><circle cx=\"150\" cy=\"110\" r=\"1\"/><circle cx=\"150\" cy=\"130\" r=\"1\"/><circle cx=\"150\" cy=\"150\" r=\"1\"/><circle cx=\"150\" cy=\"170\" r=\"1\"/><circle cx=\"150\" cy=\"190\" r=\"1\"/><circle cx=\"170\" cy=\"10\" r=\"1\"/><circle cx=\"170\" cy=\"30\" r=\"1\"/><circle cx=\"170\" cy=\"50\" r=\"1\"/><circle cx=\"170\" cy=\"70\" r=\"1\"/><circle cx=\"170\" cy=\"90\" r=\"1\"/><circle cx=\"170\" cy=\"110\" r=\"1\"/><circle cx=\"170\" cy=\"130\" r=\"1\"/><circle cx=\"170\" cy=\"150\" r=\"1\"/><circle cx=\"170\" cy=\"170\" r=\"1\"/><circle cx=\"170\" cy=\"190\" r=\"1\"/><circle cx=\"190\" cy=\"10\" r=\"1\"/><circle cx=\"190\" cy=\"30\" r=\"1\"/><circle cx=\"190\" cy=\"50\" r=\"1\"/><circle cx=\"190\" cy=\"70\" r=\"1\"/><circle cx=\"190\" cy=\"90\" r=\"1\"/><circle cx=\"190\" cy=\"110\" r=\"1\"/><circle cx=\"190\" cy=\"130\" r=\"1\"/><circle cx=\"190\" cy=\"150\" r=\"1\"/><circle cx=\"190\" cy=\"170\" r=\"1\"/><circle cx=\"190\" cy=\"190\" r=\"1\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" opacity=\".45\"><circle cx=\"110\" cy=\"110\" r=\"6\"/><path d=\"M110 98V104M110 116V122M98 110H104M116 110H122\"/></g><g fill=\"none\" stroke=\"#FB9800\" stroke-width=\"1.5\" opacity=\".7\"><path d=\"M10 26V10H26\"/></g></svg>\n",
+  "piksel": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"160\" height=\"160\" role=\"img\" aria-label=\"Tanggam pattern: pixel field (draft)\"><title>Tanggam pattern: pixel field (draft)</title><g fill=\"currentColor\" opacity=\".3\"><rect x=\"6\" y=\"6\" width=\"8\" height=\"8\"/><rect x=\"46\" y=\"6\" width=\"8\" height=\"8\"/><rect x=\"46\" y=\"46\" width=\"8\" height=\"8\"/><rect x=\"66\" y=\"46\" width=\"8\" height=\"8\"/><rect x=\"126\" y=\"46\" width=\"8\" height=\"8\"/><rect x=\"46\" y=\"66\" width=\"8\" height=\"8\"/><rect x=\"66\" y=\"66\" width=\"8\" height=\"8\"/><rect x=\"106\" y=\"86\" width=\"8\" height=\"8\"/><rect x=\"6\" y=\"106\" width=\"8\" height=\"8\"/><rect x=\"66\" y=\"126\" width=\"8\" height=\"8\"/><rect x=\"126\" y=\"126\" width=\"8\" height=\"8\"/><rect x=\"146\" y=\"126\" width=\"8\" height=\"8\"/><rect x=\"126\" y=\"146\" width=\"8\" height=\"8\"/><rect x=\"146\" y=\"146\" width=\"8\" height=\"8\"/></g><rect x=\"126\" y=\"106\" width=\"8\" height=\"8\" fill=\"#FB9800\"/></svg>\n",
+  "stensil": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" width=\"480\" height=\"240\" role=\"img\" aria-label=\"Tanggam stencil sheet: the primitive library cut from one plate (draft)\"><title>Tanggam stencil sheet: the primitive library cut from one plate (draft)</title><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12 0H468L480 12V228L468 240H0V12ZM29 34.5L29 67.5L73 67.5L73 34.5ZM105 34.5L105 73L132.5 73L149 56.5L149 40L138 29L110.5 29ZM181 73L225 73L225 29ZM284.5 37.25L259.75 37.25L254.25 42.75L254.25 59.25L259.75 64.75L284.5 64.75L284.5 57.88L303.75 57.88L303.75 44.12L284.5 44.12ZM333 73L368.75 73L377 64.75L377 37.25L368.75 29L333 29L333 42.75L355 42.75L355 59.25L333 59.25ZM409 34.5L409 48.25L436.5 48.25L436.5 67.5L453 67.5L453 34.5ZM51 139.75L31.75 159L51 178.25L70.25 159ZM149 150.75L149 137L105 137L105 150.75L118.75 150.75L110.5 181L143.5 181L135.25 150.75ZM225 181L225 137L205.75 137L205.75 181ZM181 137L181 181L200.25 181L200.25 137ZM257 175.5L301 175.5L301 142.5L257 142.5ZM327.5 153.5L327.5 164.5L382.5 164.5L382.5 153.5L371.5 153.5L366 148L349.5 148L344 153.5ZM409 142.5L409 175.5L453 175.5L453 142.5L437.19 142.5L431 150.75L424.81 142.5Z\"/></svg>\n"
+ },
+ "illustrations": {
+  "l01": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 210\" width=\"640\" height=\"210\" role=\"img\" aria-label=\"L01 flat: separate, align, join, create (draft)\"><title>L01 flat: separate, align, join, create (draft)</title><path fill=\"currentColor\" d=\"M31.2 29.4L102.89 29.4L76.77 55.52L63.4 42.15L30.15 75.4L43.52 88.77L17.4 114.89L17.4 43.2ZM137 135.2L123.2 149L51.51 149L77.63 122.88L91 136.25L124.25 103L110.88 89.63L137 63.51Z\"/><path fill=\"#76767C\" fill-rule=\"evenodd\" d=\"M104.8 81.84L84.56 61.6L104.8 41.36L125.04 61.6ZM97.9 61.6a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z\"/><text x=\"77\" y=\"190\" text-anchor=\"middle\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"11\" letter-spacing=\"1.4\" fill=\"currentColor\" opacity=\".7\">01 SEPARATE</text><path fill=\"currentColor\" d=\"M190.1 36.3L261.79 36.3L235.67 62.42L222.3 49.05L189.05 82.3L202.42 95.67L176.3 121.79L176.3 50.1ZM282.1 128.3L268.3 142.1L196.61 142.1L222.73 115.98L236.1 129.35L269.35 96.1L255.98 82.73L282.1 56.61Z\"/><path fill=\"#76767C\" fill-rule=\"evenodd\" d=\"M243 95.64L222.76 75.4L243 55.16L263.24 75.4ZM236.1 75.4a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z\"/><text x=\"229\" y=\"190\" text-anchor=\"middle\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"11\" letter-spacing=\"1.4\" fill=\"currentColor\" opacity=\".7\">02 ALIGN</text><path fill=\"currentColor\" d=\"M349 43.2L420.69 43.2L394.57 69.32L381.2 55.95L347.95 89.2L361.32 102.57L335.2 128.69L335.2 57ZM427.2 121.4L413.4 135.2L341.71 135.2L367.83 109.08L381.2 122.45L414.45 89.2L401.08 75.83L427.2 49.71Z\"/><path fill=\"#76767C\" fill-rule=\"evenodd\" d=\"M381.2 109.44L360.96 89.2L381.2 68.96L401.44 89.2ZM374.3 89.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z\"/><text x=\"381\" y=\"190\" text-anchor=\"middle\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"11\" letter-spacing=\"1.4\" fill=\"currentColor\" opacity=\".7\">03 JOIN</text><path fill=\"currentColor\" d=\"M501 43.2L572.69 43.2L546.57 69.32L533.2 55.95L499.95 89.2L513.32 102.57L487.2 128.69L487.2 57ZM579.2 121.4L565.4 135.2L493.71 135.2L519.83 109.08L533.2 122.45L566.45 89.2L553.08 75.83L579.2 49.71Z\"/><path fill=\"#FB9800\" fill-rule=\"evenodd\" d=\"M533.2 109.44L512.96 89.2L533.2 68.96L553.44 89.2ZM526.3 89.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z\"/><text x=\"533\" y=\"190\" text-anchor=\"middle\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"11\" letter-spacing=\"1.4\" fill=\"currentColor\" opacity=\".7\">04 CREATE</text></svg>\n",
+  "l02": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" width=\"640\" height=\"400\" role=\"img\" aria-label=\"L02 technical wireframe: exploded PASAK assembly (draft)\"><title>L02 technical wireframe: exploded PASAK assembly (draft)</title><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" opacity=\".85\"><path d=\"M486.6 321.5L365.1 391.6L365.1 340.5L410.4 340.5L410.4 275.5L365.1 275.5L365.1 224.4L486.6 294.5Z\"/><path d=\"M486.6 308.9L365.1 379.0L365.1 327.9L410.4 327.9L410.4 262.9L365.1 262.9L365.1 211.8L486.6 281.9Z\"/><path d=\"M486.6 321.5L486.6 308.9\"/><path d=\"M365.1 391.6L365.1 379.0\"/><path d=\"M365.1 340.5L365.1 327.9\"/><path d=\"M410.4 340.5L410.4 327.9\"/><path d=\"M410.4 275.5L410.4 262.9\"/><path d=\"M365.1 275.5L365.1 262.9\"/><path d=\"M365.1 224.4L365.1 211.8\"/><path d=\"M486.6 294.5L486.6 281.9\"/><path d=\"M133.4 321.5L133.4 294.5L254.9 224.4L254.9 275.5L209.6 275.5L209.6 340.5L254.9 340.5L254.9 391.6Z\"/><path d=\"M133.4 308.9L133.4 281.9L254.9 211.8L254.9 262.9L209.6 262.9L209.6 327.9L254.9 327.9L254.9 379.0Z\"/><path d=\"M133.4 321.5L133.4 308.9\"/><path d=\"M133.4 294.5L133.4 281.9\"/><path d=\"M254.9 224.4L254.9 211.8\"/><path d=\"M254.9 275.5L254.9 262.9\"/><path d=\"M209.6 275.5L209.6 262.9\"/><path d=\"M209.6 340.5L209.6 327.9\"/><path d=\"M254.9 340.5L254.9 327.9\"/><path d=\"M254.9 391.6L254.9 379.0\"/><path d=\"M275.7 207.2L344.3 207.2L344.3 246.8L275.7 246.8Z\"/><path d=\"M275.7 194.6L344.3 194.6L344.3 234.2L275.7 234.2Z\"/><path d=\"M275.7 207.2L275.7 194.6\"/><path d=\"M344.3 207.2L344.3 194.6\"/><path d=\"M344.3 246.8L344.3 234.2\"/><path d=\"M275.7 246.8L275.7 234.2\"/></g><path d=\"M310.0 295.4L310.0 227.0\" stroke=\"#FB9800\" stroke-width=\"1\" stroke-dasharray=\"3 4\" opacity=\".85\"/><path d=\"M350.3 194.6H398.3\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"404.3\" y=\"198.6\" text-anchor=\"start\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"10\" letter-spacing=\"1\" fill=\"currentColor\" opacity=\".75\">KEY 8.8U / R1.5</text><path d=\"M492.6 308.9H540.6\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"546.6\" y=\"312.9\" text-anchor=\"start\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"10\" letter-spacing=\"1\" fill=\"currentColor\" opacity=\".75\">GAP 2U ON 45\u00b0</text><path d=\"M127.4 308.9H79.4\" stroke=\"currentColor\" opacity=\".4\"/><text x=\"73.4\" y=\"312.9\" text-anchor=\"end\" font-family='JetBrains Mono, ui-monospace, monospace' font-size=\"10\" letter-spacing=\"1\" fill=\"currentColor\" opacity=\".75\">PLATE / CHAMFER 3</text></svg>\n",
+  "l03": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" width=\"640\" height=\"400\" role=\"img\" aria-label=\"L03 spatial matte neutral components, exploded (draft)\"><title>L03 spatial matte neutral components, exploded (draft)</title><path fill=\"#2C2C31\" d=\"M431.6 193.9L381.2 193.9L381.2 177.9L431.6 177.9Z\"/><path fill=\"#232327\" d=\"M516.2 245.0L381.2 322.9L381.2 306.9L516.2 229.0Z\"/><path fill=\"#3A3A40\" d=\"M516.2 229.0L381.2 306.9L381.2 250.1L431.6 250.1L431.6 177.9L381.2 177.9L381.2 121.1L516.2 199.0Z\"/><path fill=\"#2C2C31\" d=\"M258.8 193.9L208.4 193.9L208.4 177.9L258.8 177.9Z\"/><path fill=\"#2C2C31\" d=\"M258.8 322.9L123.8 245.0L123.8 229.0L258.8 306.9Z\"/><path fill=\"#3A3A40\" d=\"M123.8 229.0L123.8 199.0L258.8 121.1L258.8 177.9L208.4 177.9L208.4 250.1L258.8 250.1L258.8 306.9Z\"/><path fill=\"#2C2C31\" d=\"M358.1 182.0L281.9 182.0L281.9 166.0L358.1 166.0Z\"/><path fill=\"#55555D\" d=\"M281.9 122.0L358.1 122.0L358.1 166.0L281.9 166.0Z\"/><path fill=\"#0B0B0C\" d=\"M333.0 151.5L333.8 151.0L334.6 150.5L335.3 149.9L335.9 149.3L336.5 148.7L337.0 148.1L337.4 147.4L337.7 146.7L338.0 146.1L338.2 145.4L338.3 144.7L338.4 144.0L338.3 143.3L338.2 142.6L338.0 141.9L337.7 141.3L337.4 140.6L337.0 139.9L336.5 139.3L335.9 138.7L335.3 138.1L334.6 137.5L333.8 137.0L333.0 136.5L332.1 136.0L331.2 135.6L330.2 135.2L329.2 134.8L328.1 134.5L327.0 134.2L325.9 134.0L324.8 133.8L323.6 133.6L322.4 133.5L321.2 133.4L320.0 133.4L318.8 133.4L317.6 133.5L316.4 133.6L315.2 133.8L314.1 134.0L313.0 134.2L311.9 134.5L310.8 134.8L309.8 135.2L308.8 135.6L307.9 136.0L307.0 136.5L306.2 137.0L305.4 137.5L304.7 138.1L304.1 138.7L303.5 139.3L303.0 139.9L302.6 140.6L302.3 141.3L302.0 141.9L301.8 142.6L301.7 143.3L301.6 144.0L301.7 144.7L301.8 145.4L302.0 146.1L302.3 146.7L302.6 147.4L303.0 148.1L303.5 148.7L304.1 149.3L304.7 149.9L305.4 150.5L306.2 151.0L307.0 151.5L307.9 152.0L308.8 152.4L309.8 152.8L310.8 153.2L311.9 153.5L313.0 153.8L314.1 154.0L315.2 154.2L316.4 154.4L317.6 154.5L318.8 154.6L320.0 154.6L321.2 154.6L322.4 154.5L323.6 154.4L324.8 154.2L325.9 154.0L327.0 153.8L328.1 153.5L329.2 153.2L330.2 152.8L331.2 152.4L332.1 152.0Z\"/></svg>\n",
+  "l04": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" width=\"640\" height=\"400\" role=\"img\" aria-label=\"L04 signature precision-machined material, assembled (draft)\"><title>L04 signature precision-machined material, assembled (draft)</title><path fill=\"#1D1D20\" d=\"M307.8 193.9L257.4 193.9L257.4 177.9L307.8 177.9Z\"/><path fill=\"#1D1D20\" d=\"M307.8 322.9L172.8 245.0L172.8 229.0L307.8 306.9Z\"/><path fill=\"#2C2C31\" stroke=\"#76767C\" stroke-width=\"1\" d=\"M172.8 229.0L172.8 199.0L307.8 121.1L307.8 177.9L257.4 177.9L257.4 250.1L307.8 250.1L307.8 306.9Z\"/><path fill=\"#131315\" d=\"M382.6 193.9L332.2 193.9L332.2 177.9L382.6 177.9Z\"/><path fill=\"#131315\" d=\"M467.2 245.0L332.2 322.9L332.2 306.9L467.2 229.0Z\"/><path fill=\"#2C2C31\" stroke=\"#76767C\" stroke-width=\"1\" d=\"M467.2 229.0L332.2 306.9L332.2 250.1L382.6 250.1L382.6 177.9L332.2 177.9L332.2 121.1L467.2 199.0Z\"/><path fill=\"#B54708\" d=\"M358.1 246.0L281.9 246.0L281.9 230.0L358.1 230.0Z\"/><path fill=\"#FB9800\" d=\"M281.9 186.0L358.1 186.0L358.1 230.0L281.9 230.0Z\"/><path fill=\"#0B0B0C\" d=\"M333.0 215.5L333.8 215.0L334.6 214.5L335.3 213.9L335.9 213.3L336.5 212.7L337.0 212.1L337.4 211.4L337.7 210.7L338.0 210.1L338.2 209.4L338.3 208.7L338.4 208.0L338.3 207.3L338.2 206.6L338.0 205.9L337.7 205.3L337.4 204.6L337.0 203.9L336.5 203.3L335.9 202.7L335.3 202.1L334.6 201.5L333.8 201.0L333.0 200.5L332.1 200.0L331.2 199.6L330.2 199.2L329.2 198.8L328.1 198.5L327.0 198.2L325.9 198.0L324.8 197.8L323.6 197.6L322.4 197.5L321.2 197.4L320.0 197.4L318.8 197.4L317.6 197.5L316.4 197.6L315.2 197.8L314.1 198.0L313.0 198.2L311.9 198.5L310.8 198.8L309.8 199.2L308.8 199.6L307.9 200.0L307.0 200.5L306.2 201.0L305.4 201.5L304.7 202.1L304.1 202.7L303.5 203.3L303.0 203.9L302.6 204.6L302.3 205.3L302.0 205.9L301.8 206.6L301.7 207.3L301.6 208.0L301.7 208.7L301.8 209.4L302.0 210.1L302.3 210.7L302.6 211.4L303.0 212.1L303.5 212.7L304.1 213.3L304.7 213.9L305.4 214.5L306.2 215.0L307.0 215.5L307.9 216.0L308.8 216.4L309.8 216.8L310.8 217.2L311.9 217.5L313.0 217.8L314.1 218.0L315.2 218.2L316.4 218.4L317.6 218.5L318.8 218.6L320.0 218.6L321.2 218.6L322.4 218.5L323.6 218.4L324.8 218.2L325.9 218.0L327.0 217.8L328.1 217.5L329.2 217.2L330.2 216.8L331.2 216.4L332.1 216.0Z\"/></svg>\n"
+ },
+ "mail_placeholder": "01"
+}

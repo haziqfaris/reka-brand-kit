@@ -1,0 +1,380 @@
+{
+ "summary": [
+  {
+   "check": "SVG files: well-formed XML (ElementTree and xmllint)",
+   "result": "81 of 81",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "No raster, script, external reference, gradient, filter or shadow",
+   "result": "0 found",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Colours limited to REKA tokens (plus three flagged neutral faces in L03)",
+   "result": "12 colours, 0 off-palette",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Glyphs: 24-unit viewBox, title present, no point outside the canvas",
+   "result": "55 of 55",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "16 px: every part stays separate (small build, raster count = part count)",
+   "result": "15 of 15",
+   "ok": true,
+   "detail": "Merged at 16 px: "
+  },
+  {
+   "check": "24 px: every part stays separate",
+   "result": "15 of 15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Shortlist (PASAK, BILAH, LALUAN) intact at 16 px",
+   "result": "yes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Glyph colourways meet 3:1 for graphics (WCAG 1.4.11)",
+   "result": "8.99, 17.41, 15.6, 8.99, 3.28",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Orange #FB9800 on light #F7F6F3",
+   "result": "2.03:1, not used for glyphs",
+   "ok": true,
+   "detail": "Below 3:1. On light, glyphs use ink #1D1D1D, or #E65D01 where colour is needed."
+  },
+  {
+   "check": "Gallery body and secondary text on dark (4.5:1 AA)",
+   "result": "17.41, 9.24",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Captions #8A8A90 on #0B0B0C and #161618 (4.5:1 AA)",
+   "result": "5.73, 5.27",
+   "ok": true,
+   "detail": "Kit outline token used for captions; the kit's dark Mute #76767C is 4.36:1 and is kept for non-text only"
+  },
+  {
+   "check": "No em dashes in files written for this exploration",
+   "result": "0 files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "No currency figures",
+   "result": "0 files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Gallery fonts: Poppins and JetBrains Mono only",
+   "result": "JetBrains+Mono, Poppins",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "No border-radius in the gallery except the two documented exceptions",
+   "result": "2 uses (OS mask preview, 8px nav pill)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Reduced motion handled",
+   "result": "prefers-reduced-motion present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "In-page links resolve",
+   "result": "80 links, 0 broken",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Gallery: no horizontal overflow at 360, 768 and 1280 px",
+   "result": "360: ok, 768: ok, 1280: ok",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Gallery: controls at least 44 px tall",
+   "result": "0 smaller",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Gallery: no console or script errors",
+   "result": "0 errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Gallery: details, compare (max 3), filter and reduced-motion end state work",
+   "result": "details True, compare 3, limit True, shortlist filter 3, reduced motion True",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "results": {
+  "raster": [
+   {
+    "id": "01",
+    "name": "PASAK",
+    "pieces": 3,
+    "cc16": 3,
+    "low16": 2,
+    "cc24": 3,
+    "low24": 0,
+    "cc32": 3,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "02",
+    "name": "LALUAN",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 0,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "03",
+    "name": "EKOR",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 6,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "04",
+    "name": "TERIMA",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 0,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "05",
+    "name": "SIMPUL",
+    "pieces": 5,
+    "cc16": 5,
+    "low16": 0,
+    "cc24": 5,
+    "low24": 0,
+    "cc32": 5,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "06",
+    "name": "BILAH",
+    "pieces": 1,
+    "cc16": 1,
+    "low16": 0,
+    "cc24": 1,
+    "low24": 0,
+    "cc32": 1,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "07",
+    "name": "TUKAR",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 0,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "08",
+    "name": "KANCING",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 0,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "09",
+    "name": "LAPIS",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 0,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "10",
+    "name": "ALIR",
+    "pieces": 3,
+    "cc16": 3,
+    "low16": 0,
+    "cc24": 3,
+    "low24": 0,
+    "cc32": 3,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "11",
+    "name": "SIMPANG",
+    "pieces": 3,
+    "cc16": 3,
+    "low16": 21,
+    "cc24": 3,
+    "low24": 0,
+    "cc32": 3,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "12",
+    "name": "JARI",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 24,
+    "cc24": 2,
+    "low24": 4,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "13",
+    "name": "SUSUN",
+    "pieces": 1,
+    "cc16": 1,
+    "low16": 0,
+    "cc24": 1,
+    "low24": 0,
+    "cc32": 1,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "14",
+    "name": "KEPING",
+    "pieces": 2,
+    "cc16": 2,
+    "low16": 15,
+    "cc24": 2,
+    "low24": 0,
+    "cc32": 2,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   },
+   {
+    "id": "15",
+    "name": "PIKSEL",
+    "pieces": 3,
+    "cc16": 3,
+    "low16": 0,
+    "cc24": 3,
+    "low24": 0,
+    "cc32": 3,
+    "low32": 0,
+    "ok16": true,
+    "ok24": true
+   }
+  ],
+  "contrast": [
+   {
+    "fg": "#FB9800",
+    "bg": "#0B0B0C",
+    "ratio": 8.99
+   },
+   {
+    "fg": "#F1F1F0",
+    "bg": "#0B0B0C",
+    "ratio": 17.41
+   },
+   {
+    "fg": "#1D1D1D",
+    "bg": "#F7F6F3",
+    "ratio": 15.6
+   },
+   {
+    "fg": "#0B0B0C",
+    "bg": "#FB9800",
+    "ratio": 8.99
+   },
+   {
+    "fg": "#E65D01",
+    "bg": "#F7F6F3",
+    "ratio": 3.28
+   },
+   {
+    "fg": "#FB9800",
+    "bg": "#F7F6F3",
+    "ratio": 2.03
+   },
+   {
+    "fg": "#B9B9BD",
+    "bg": "#161618",
+    "ratio": 9.24
+   },
+   {
+    "fg": "#76767C",
+    "bg": "#0B0B0C",
+    "ratio": 4.36
+   },
+   {
+    "fg": "#F1F1F0",
+    "bg": "#161618",
+    "ratio": 15.99
+   }
+  ]
+ },
+ "neutral_faces": [
+  "#3A3A40",
+  "#55555D"
+ ]
+}

@@ -46,5 +46,26 @@ Function metaphor: message exchange, routing, connection, organised communicatio
 8. Integrate into brand master only after approval, regenerate exports and tokens only as needed.
 9. Claude Code review, testing, implementation and PR; approval required before merge.
 
+## Exploration round 2 (7 December 2026)
+
+Start with [review.md](review.md), then open [gallery.html](gallery.html). Everything below is draft and lives only in this folder.
+
+| File | What |
+|---|---|
+| [review.md](review.md) | Decisions needed, shortlist, every candidate with its risks, canon/draft/rejected |
+| [gallery.html](gallery.html) | Interactive review gallery (self-contained) |
+| [audit.md](audit.md) | Reconciliation with the brand kit: rules, conflicts T1 to T8, risks, provenance |
+| [spec-draft.md](spec-draft.md) | Construction grammar v0.2 (revises v0.1 below; not approved) |
+| [integration-proposal.md](integration-proposal.md), [integration/](integration/) | Proposed changes to the guidelines, ai-docs, assets and tokens, with previews |
+| [validation-report.md](validation-report.md) | SVG, small-size, contrast, brand-rule and gallery checks |
+| `candidates/` | 15 REKA-mail candidates, each with a 16 to 24 px build |
+| `primitives/` | 16 primitives and `sprite.svg` |
+| `icons/` | 8 app family studies (illustrative names) and `tiles/` |
+| `patterns/`, `illustrations/` | 6 patterns; L01 to L04 illustrations |
+| [motion-demo.html](motion-demo.html) | Assembly motion with reduced-motion mode |
+| `tools/` | The generator (`tg.py`, `concepts.py`, `build.py`), validator and gallery builder |
+
+Roadmap update: steps 5 (geometry grammar), 6 (REKA-mail glyphs) and 7 (illustration, pattern, motion and icon system) are drafted and validated; each waits for the owner decisions in review.md. Step 8 (integration) is proposed, not applied.
+
 ## Deliverable boundaries
 Current branch is a design exploration handoff. No master assets, existing tokens, website or product code changed. Generated board marks/stripe approximations and text are not official assets. All dimensions, glyph examples and proposed extensions are subject to review.

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TANGGAM review gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+{{SPRITE}}
+<a class="skip" href="#mail">Skip to the REKA-mail candidates</a>
+<header class="top">
+  <img class="lockup" src="{{LOCKUP}}" alt="REKA">
+  <nav class="rail scroll" aria-label="Sections">
+    <a href="#decide">Decisions</a><a href="#reconcile">Reconciliation</a><a href="#grammar">Grammar</a><a href="#primitives">Primitives</a><a href="#mail">REKA-mail</a><a href="#matrix">Size test</a><a href="#recommend">Shortlist</a><a href="#icons">Icon family</a><a href="#patterns">Patterns</a><a href="#illustration">Illustration</a><a href="#motion">Motion</a><a href="#apply">In use</a><a href="#integrate">Integration</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero band dots" id="intro">
+  <div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hero-copy">
+    <p class="kick"><span class="st st-draft">Draft for owner review</span> 7 December 2026</p>
+    <h1>TANGGAM</h1>
+    <p class="lede">REKA's construction language. Minimal Cyberpunk stays the identity; Tanggam is how new symbols are built: plates, keys, gaps and one registration hole, cut on the same 45-degree axis as the Scalpel in the mark.</p>
+    <ul class="facts">
+      <li><b>{{NCAND}}</b><span>REKA-mail candidates</span></li>
+      <li><b>{{NPRIM}}</b><span>primitives</span></li>
+      <li><b>3</b><span>decisions for you</span></li>
+    </ul>
+    <p class="note">Nothing on this page is an approved REKA asset. The master mark, colours and typefaces are unchanged and appear here only as official files.</p>
+  </div>
+  <figure class="hero-fig cut12">
+    <div class="asm-wrap" id="heroAsm">{{MOTION}}</div>
+    <figcaption><span class="label">PASAK / SEPARATE, ALIGN, JOIN, CREATE</span><button class="btn" type="button" data-play="heroAsm">Replay</button></figcaption>
+  </figure>
+</section>
+
+<section class="band" id="decide">
+  <h2>Three decisions unblock the next round</h2>
+  <p class="sub">Everything else is done and committed to <code>design/tanggam-creative-language</code>. Nothing is merged and the master is untouched.</p>
+  <ol class="decisions">{{DECISIONS}}</ol>
+</section>
+
+<section class="band alt" id="reconcile">
+  <h2>Tanggam sits inside the kit, not on top of it</h2>
+  <p class="sub">What is canon, what conflicts, what is draft and what is rejected. Full audit in <code>audit.md</code>.</p>
+  <div class="scroll"><table class="t stack"><thead><tr><th>Status</th><th>Item</th><th>Source</th><th>How this exploration treats it</th></tr></thead><tbody>{{RECON}}</tbody></table></div>
+</section>
+
+<section class="band" id="grammar">
+  <h2>Grammar v0.2: the draft rules, tested and revised</h2>
+  <p class="sub">v0.1 proposed a 24-unit grid, 3-unit inset and 2-unit chamfer. Rendering every candidate at 16 to 64 px changed five of those rules.</p>
+  <div class="gram">
+    <figure class="cut12 gridfig">{{GRID}}<figcaption>24u grid, 20u live area (orange), 18u UI-icon keyline, PASAK in place. The rising diagonal is the Scalpel axis.</figcaption></figure>
+    <figure class="cut12 axisfig"><img src="{{SCALPEL}}" alt="Official REKA Scalpel component"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M0 100L100 0" stroke="#FB9800" stroke-width=".5" stroke-dasharray="2 2"/></svg><figcaption>Official Scalpel, unaltered, with a 45-degree guide. Measured axis: 44.7 degrees.</figcaption></figure>
+  </div>
+  <div class="scroll"><table class="t stack"><thead><tr><th>Rule</th><th>v0.1</th><th>v0.2 proposal</th><th>Evidence</th></tr></thead><tbody>{{RULES}}</tbody></table></div>
+  <h3 class="h3">Counterexamples</h3>
+  <ul class="counter">{{COUNTER}}</ul>
+</section>
+
+<section class="band alt" id="primitives">
+  <h2>Sixteen primitives build every glyph</h2>
+  <p class="sub">Named in Malay, after the workshop. Each is one operation in <code>tools/tg.py</code>, so every candidate below can be traced back to them. SVGs in <code>primitives/</code>, sprite in <code>primitives/sprite.svg</code>.</p>
+  <ul class="prims">{{PRIMS}}</ul>
+  <figure class="cut9 sheet"><div class="pw" style="background-image:url({{SHEET}})"></div></figure>
+</section>
+
+<section class="band" id="mail">
+  <h2>Fifteen REKA-mail candidates, no envelopes</h2>
+  <p class="sub">Exchange, route, hub, flow, layer and link, plus plate and pixel glyphs. Mono first; switch colourway, grid and small build. Tick up to three to compare.</p>
+  <div class="ctrl" role="group" aria-label="Candidate controls">
+    <div class="chips" id="filters" role="group" aria-label="Filter by metaphor"></div>
+    <label class="sel">Colourway <select id="way"></select></label>
+    <label class="tog"><input type="checkbox" id="gridOn"> Grid</label>
+    <label class="tog"><input type="checkbox" id="smallOn"> 16 to 24 px build</label>
+  </div>
+  <div class="cards" id="cards" aria-live="polite"></div>
+  <p class="none" id="none" hidden>No candidate matches this filter.</p>
+</section>
+
+<div class="tray" id="tray" hidden>
+  <div class="tray-in"><span class="label">Compare</span><div class="tray-items" id="trayItems"></div><button class="btn" type="button" id="trayOpen">Open comparison</button><button class="btn ghost" type="button" id="trayClear">Clear</button></div>
+</div>
+<dialog id="cmp" class="dlg cut12" aria-labelledby="cmpTitle"><div class="dlg-h"><h2 id="cmpTitle">Comparison</h2><button class="btn ghost" type="button" data-close>Close</button></div><div id="cmpBody" class="cmp"></div></dialog>
+<dialog id="det" class="dlg cut12" aria-labelledby="detTitle"><div class="dlg-h"><h2 id="detTitle">Candidate</h2><button class="btn ghost" type="button" data-close>Close</button></div><div id="detBody"></div></dialog>
+
+<section class="band alt" id="matrix">
+  <h2>Every candidate at real pixel size</h2>
+  <p class="sub">16 and 24 px use the small build (holes removed). Displayed at 1:1 CSS pixels. Gap survival at 16 px is measured in <code>validation-report.md</code>.</p>
+  <div class="scroll"><table class="t mxt"><thead><tr><th>Candidate</th><th colspan="5">On near-black: 16 / 24 / 32 / 48 / 64</th><th colspan="5">On light: 16 / 24 / 32 / 48 / 64</th></tr></thead><tbody>{{MATRIX}}</tbody></table></div>
+  <h3 class="h3">Colourways and contrast</h3>
+  <div class="scroll"><table class="t stack"><thead><tr><th>Sample</th><th>Colourway</th><th>Contrast</th><th>3:1 graphics</th><th>Use</th></tr></thead><tbody>{{WAYROWS}}</tbody></table></div>
+</section>
+
+<section class="band" id="recommend">
+  <h2>Shortlist: PASAK, BILAH, LALUAN</h2>
+  <p class="sub">A recommendation, not a selection. The choice is yours.</p>
+  <div class="recs">{{REC}}</div>
+</section>
+
+<section class="band alt" id="icons">
+  <h2>One family, built from the same plates</h2>
+  <p class="sub">Illustrative only: these names are not a confirmed product roadmap. Mail shows PASAK as a placeholder. Authored tile uses the product-header cut from the UI spec; the third tile previews an OS mask, which the operating system applies, not REKA.</p>
+  <ul class="icons">{{ICONS}}</ul>
+</section>
+
+<section class="band" id="patterns">
+  <h2>Secondary graphics stay sparse</h2>
+  <p class="sub">Six patterns for backgrounds, dividers and covers. The official and public stripes stay the primary graphic and are never replaced.</p>
+  <div class="pats">{{PATTERNS}}</div>
+  <div class="stripe-ref"><span class="label">Official public stripe, for reference, unaltered</span><div class="stripe" role="img" aria-label="REKA public stripe"></div></div>
+</section>
+
+<section class="band alt" id="illustration">
+  <h2>Four levels of illustration, flat first</h2>
+  <p class="sub">L01 is the default. Each step up costs more attention and is used less. No gradients, glows or soft shadows at any level.</p>
+  <div class="ills">{{ILLS}}</div>
+</section>
+
+<section class="band" id="motion">
+  <h2>Assembly motion: separate, align, join, create</h2>
+  <p class="sub">The guidelines already ask motion to explode and assemble to show how things are built. Tanggam makes that specific. It plays once, on a trigger, never on a loop.</p>
+  <div class="mot">
+    <figure class="cut12 motfig"><div class="asm-wrap big" id="motAsm">{{MOTION}}</div>
+      <figcaption><div class="steps" role="group" aria-label="Show a step"><button class="btn" type="button" data-play="motAsm">Play</button><button class="btn ghost" type="button" data-step="0">1 Separate</button><button class="btn ghost" type="button" data-step="1">2 Align</button><button class="btn ghost" type="button" data-step="2">3 Join</button><button class="btn ghost" type="button" data-step="3">4 Create</button></div>
+      <label class="tog"><input type="checkbox" id="rmOn"> Preview reduced motion</label></figcaption></figure>
+    <div class="scroll"><table class="t"><thead><tr><th>Phase</th><th>Duration</th><th>Property</th></tr></thead><tbody>
+      <tr><td>Separate (start state)</td><td class="num">0 ms</td><td>Parts offset 3u outward along their own normal</td></tr>
+      <tr><td>Align</td><td class="num">150 ms</td><td>Key rotates 45° to the gap axis; opacity 0 to 1</td></tr>
+      <tr><td>Join</td><td class="num">280 ms</td><td>Plates translate to rest; key slides along the 45° gap</td></tr>
+      <tr><td>Create</td><td class="num">120 ms</td><td>Key fill to orange; nothing else changes</td></tr>
+      <tr><td>Easing</td><td colspan="2"><code>cubic-bezier(.2,.85,.2,1)</code> (guidelines), transform and opacity only</td></tr>
+      <tr><td>Reduced motion</td><td colspan="2">The assembled end state, shown at once</td></tr>
+    </tbody></table></div>
+  </div>
+</section>
+
+<section class="band alt" id="apply">
+  <h2>How it would sit in the product</h2>
+  <p class="sub">Illustrative placements only, not product UI and not a claim about features.</p>
+  <div class="apps">
+    <figure class="cut9 app-side"><div class="side"><div class="sbh"><span class="sbt" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#c01"/></svg></span><b>REKA-mail</b></div><span class="nav on">Inbox</span><span class="nav">Routes</span><span class="nav">Archive</span></div><figcaption>Sidebar brand header, per <code>reka-ui-components.md</code></figcaption></figure>
+    <figure class="cut9 app-tab"><div class="tabbar"><span class="tab on"><svg viewBox="0 0 24 24"><use href="#s01"/></svg>REKA-mail</span><span class="tab"><img src="{{MARK}}" alt="">reka.re</span></div><figcaption>Favicon at 16 px beside the official mark</figcaption></figure>
+    <figure class="cut9 app-dock"><div class="dock">{{DOCK}}</div><figcaption>App tiles at 48 px</figcaption></figure>
+  </div>
+</section>
+
+<section class="band" id="integrate">
+  <h2>Integration waits for your approval</h2>
+  <p class="sub">Proposal in <code>integration-proposal.md</code>. Nothing below has been applied to <code>brand-guidelines.html</code>, <code>ai-docs/</code>, <code>tokens/</code> or <code>assets/</code>.</p>
+  <ol class="plan">
+    <li><b>brand-guidelines.html</b> Graphic language gains a "Tanggam construction" section after Motifs; Product marks gains REKA-mail once chosen; Motion gains the assembly spec.</li>
+    <li><b>ai-docs/</b> New <code>reka-tanggam.md</code> export; <code>reka-design-language.md</code> links to it.</li>
+    <li><b>assets/tanggam/</b> Primitives and the chosen mark move here, with the old paths untouched.</li>
+    <li><b>tokens/</b> Only if needed: <code>--tg-unit</code>, gap and chamfer tiers. No colour changes.</li>
+    <li><b>guide/</b> Decisions logged in 06; REKA-mail product and colour family added to 07.</li>
+  </ol>
+  <h3 class="h3">Validation</h3>
+  {{VALID}}
+  <h3 class="h3">Not used, on purpose</h3>
+  <p>Envelopes, paper planes, R and M monograms, gradient SaaS marks, literal skulls, the reference images themselves, the neon reference colour, any third-party alphabet, and any generated board logo. The six reference images stay private and are not in this public repository.</p>
+</section>
+</main>
+<footer class="foot"><div class="stripe" role="img" aria-label="REKA public stripe"></div><p>REKA Inisiatif · TANGGAM exploration · branch design/tanggam-creative-language · draft, not for release</p></footer>
+<script>
+{{JS}}
+</script>
+</body>
+</html>
