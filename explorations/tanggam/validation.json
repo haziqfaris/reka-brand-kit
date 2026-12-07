@@ -80,8 +80,8 @@
   },
   {
    "check": "No em dashes in files written for this exploration",
-   "result": "0 files",
-   "ok": true,
+   "result": "tools/integrate.py",
+   "ok": false,
    "detail": ""
   },
   {

@@ -81,3 +81,6 @@ background: url('assets/reka-pubstripe-tile.svg') repeat-x center / auto 100%;
 - Spin (HUD mark): 12s linear infinite
 - Live dot pulse: 2s ease-in-out infinite (opacity 1→0.25→1)
 - Prefer CSS transforms; animate `opacity` and `transform` only
+
+## Tanggam construction
+New symbols (product marks, app icons, pictograms, patterns, explanatory illustration) are built with Tanggam: a 24-unit grid, 45 and 90 degree angles, 1 to 3 fitted plates with gaps of at least 1.5u. The motifs above stay the kit for interface instrumentation. Full rules: `reka-tanggam.md`.

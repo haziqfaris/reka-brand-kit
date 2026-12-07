@@ -1,4 +1,4 @@
-/* REKA design tokens v1.1.0, transcribed from brand-guidelines.html (the master). Change the guidelines first. */
+/* REKA design tokens v1.2.0, transcribed from brand-guidelines.html (the master). Change the guidelines first. */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap");
 
 :root {
@@ -47,6 +47,24 @@
 
   /* motion */
   --ease: cubic-bezier(.2, .85, .2, 1);
+
+  /* Tanggam construction (1.2.0): units of the 24-unit symbol grid, not pixels */
+  --tg-grid: 24;
+  --tg-live-inset: 2;
+  --tg-icon-inset: 3;
+  --tg-gap-clearance: 1.5;
+  --tg-gap-seam: 2;
+  --tg-gap-channel: 2.5;
+  --tg-chamfer-minor: 2;
+  --tg-chamfer-major: 4;
+  --tg-chamfer-signature: 6;
+  --tg-hole-min: 1.1;
+  --tg-hole-max: 1.5;
+  --tg-tile-cut: 28%;
+  --tg-tile-glyph: 60%;
+  --tg-align: 150ms;
+  --tg-join: 280ms;
+  --tg-create: 120ms;
 }
 
 /* chamfer cuts, not border-radius */

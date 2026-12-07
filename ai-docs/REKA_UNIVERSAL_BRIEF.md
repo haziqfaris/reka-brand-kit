@@ -99,3 +99,6 @@ When starting any design or build task, attach:
 
 The **Brand Guidelines HTML** (`brand-guidelines.html`) is the single visual master.
 All .md briefs are exports from it. Edit the almanac first, always.
+
+## New symbols
+Drawing a new REKA symbol (a product mark, an app icon, a pictogram)? Build it with Tanggam and read `reka-tanggam.md` first. Never use Tanggam on the master mark, the wordmark or the stripes.

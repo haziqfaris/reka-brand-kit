@@ -1,5 +1,7 @@
 # Proposed integration into the REKA Brand Kit
 
+> **Status, 7 December 2026:** applied on this branch by `tools/integrate.py` (guidelines section `#tanggam`, Motifs sentence, Motion card, REKA-mail product slot, Digital UI tile rule, downloads, `ai-docs/reka-tanggam.md` and pointers, `assets/tanggam/`, tokens 1.2.0). Not merged. Waiting on the owner for open questions 22 and 23 before it is logged as adopted.
+
 Status: proposal only, not applied · 7 December 2026
 The REKA-mail mark is chosen (SIMPANG). The rest applies after the owner approves the two remaining decisions in `review.md`. Until then nothing in `brand-guidelines.html`, `ai-docs/`, `tokens/` or `assets/` changes.
 
