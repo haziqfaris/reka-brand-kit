@@ -46,6 +46,9 @@ def g3(): return oct_(holes=[(18.6, 12, 1.3)], tip=1.5)
 def g4(): return oct_(ch=(4, 4, 4, 4), cin=2.5, cout=2.5)
 def g5(): return oct_(holes=[(6.2, 6.8, 1.3)], ch=(6, 4, 4, 2))
 
+def final():  # owner: bring the circle back in the wedge (7 Dec 2026)
+    return oct_(holes=[(18.6, 12, 1.3)])
+
 def pix():  # 8x8 pixel build for LED/loader use
     return Glyph([pixels([
         "####..##",
@@ -59,4 +62,4 @@ def pix():  # 8x8 pixel build for LED/loader use
     ])])
 
 VARIANTS = [("A", "Round 2 as reviewed", v1), ("B", "Major chamfers, flat wedge tip", v2), ("C", "Channel in, seams out", v3),
-            ("D", "Wedge as a separate key", v4), ("E", "Asymmetric, rising diagonal", v5), ("F", "Refined", v6), ("G", "Octagon, perpendicular exits", g1), ("H", "G with two holes", g2), ("I", "G, tip flat, wedge hole", g3), ("J", "G, all channels 2.5u", g4), ("K", "G, signature cut tl, one hole", g5), ("P", "Pixel 8x8", pix)]
+            ("D", "Wedge as a separate key", v4), ("E", "Asymmetric, rising diagonal", v5), ("F", "Refined", v6), ("G", "Octagon, perpendicular exits", g1), ("H", "G with two holes", g2), ("I", "G, tip flat, wedge hole", g3), ("J", "G, all channels 2.5u", g4), ("K", "G, signature cut tl, one hole", g5), ("L", "Final: G with the wedge circle", final), ("P", "Pixel 8x8", pix)]

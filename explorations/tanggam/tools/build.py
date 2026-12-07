@@ -60,7 +60,7 @@ sprite = "".join(f'<symbol id="tg-{slug(p["name"])}" viewBox="0 0 24 24"><title>
 w("primitives/sprite.svg", f'<svg xmlns="http://www.w3.org/2000/svg" style="display:none">{sprite}</svg>\n')
 
 # ---------------------------------------------------------------- icons (illustrative family)
-from simpang import g1 as simpang_final, VARIANTS as SIMPANG_VARIANTS
+from simpang import final as simpang_final, VARIANTS as SIMPANG_VARIANTS
 _mf = simpang_final()
 mail = dict(d=_mf.path(True), ds=_mf.path(False))
 for key, label, fn in ICONS:
@@ -208,13 +208,14 @@ for i, (lab, dx, done) in enumerate(steps):
         return "M" + "L".join(f"{fmt(ox + x * 4.6)} {fmt(34 + y * 4.6)}" for x, y in list(orient(p, 1).exterior.coords)[:-1]) + "Z"
     col = C["orange"] if done else "currentColor"
     body += f'<path fill="{col}" d="{pp(ul, dx)}{pp(lr, dx)}"/>'
-    body += f'<path fill="{C["orange"] if done else C["mute"]}" d="{pp(key, dx * 1.5)}"/>'
+    kx, ky = ovec(key, dx * 1.5)
+    body += f'<path fill="{C["orange"] if done else C["mute"]}" fill-rule="evenodd" d="{pp(key, dx * 1.5)}M{fmt(ox + (17.3 + kx) * 4.6)} {fmt(34 + (12 + ky) * 4.6)}a{fmt(1.3*4.6)} {fmt(1.3*4.6)} 0 1 0 {fmt(2.6*4.6)} 0a{fmt(1.3*4.6)} {fmt(1.3*4.6)} 0 1 0 {fmt(-2.6*4.6)} 0Z"/>'
     body += f'<text x="{ox + 55}" y="190" text-anchor="middle" {mono} font-size="11" letter-spacing="1.4" fill="currentColor" opacity=".7">{i+1:02d} {lab}</text>'
 ILL["l01"] = ill("l01-flat-assembly", body, "L01 flat: SIMPANG separate, align, join, create (draft)", 640, 210)
 
 R = lambda p: p
 ulr, lrr, keyr = R(ul), R(lr), R(key)
-khole = (keyr.centroid.x, keyr.centroid.y, 0)
+khole = (18.6, 12, 1.3)
 
 def outward(p, d):
     cx, cy = p.centroid.x - 12, p.centroid.y - 12
@@ -250,14 +251,14 @@ ILL["l02"] = ill("l02-wireframe-exploded", body, "L02 technical wireframe: explo
 body = ""
 for p, z, top in sorted([(outward(ulr, 4), 0, "#3A3A40"), (outward(lrr, 4), 0, "#3A3A40")], key=lambda t: t[0].centroid.x + t[0].centroid.y):
     body += extrude(p, 1.6, top, "#232327", "#2C2C31", 10, 330, 150)
-body += extrude(keyr, 1.6, "#55555D", "#26262C", "#2C2C31", 10, 330, 150, z0=5, holes=[])
+body += extrude(keyr, 1.6, "#55555D", "#26262C", "#2C2C31", 10, 330, 150, z0=5, holes=[khole])
 ILL["l03"] = ill("l03-matte-spatial", body, "L03 spatial matte neutral components, exploded (draft)", 640, 400)
 
 # L04 precision machined, assembled; orange only on the key
 body = ""
 for p in sorted([ulr, lrr], key=lambda q: q.centroid.x + q.centroid.y):
     body += extrude(p, 1.6, "#2C2C31", "#131315", "#1D1D20", 10, 330, 150, edge="#76767C")
-body += extrude(keyr, 1.6, C["orange"], C["dk"], "#B54708", 10, 330, 150, z0=0.6, holes=[])
+body += extrude(keyr, 1.6, C["orange"], C["dk"], "#B54708", 10, 330, 150, z0=0.6, holes=[khole])
 ILL["l04"] = ill("l04-machined", body, "L04 signature precision-machined material, assembled (draft)", 640, 400)
 
 data["patterns"] = P

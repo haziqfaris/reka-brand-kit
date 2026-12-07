@@ -11,13 +11,13 @@
   12
  ],
  "exits": "Seams leave at 45 degrees and cross the top-right and bottom-right chamfers at right angles: no acute corners",
- "holes": "none (avoids an eye reading on the wedge; keeps the small build identical to the master)",
+ "holes": "One r1.3u registration circle in the wedge at 18.6,12 (owner's choice); removed in the 16 to 24 px build and the favicon",
  "parts": 3,
  "metrics": {
   "pieces": 3,
   "min_gap": 2.0,
-  "min_feature": 7.0,
-  "ink": 0.749,
+  "min_feature": 3.25,
+  "ink": 0.736,
   "bounds": [
    2.0,
    2.0,
@@ -233,6 +233,23 @@
    }
   },
   {
+   "k": "L",
+   "name": "Final: G with the wedge circle",
+   "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29ZM17.3 12a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+   "m": {
+    "pieces": 3,
+    "min_gap": 2.0,
+    "min_feature": 3.25,
+    "ink": 0.736,
+    "bounds": [
+     2.0,
+     2.0,
+     22.0,
+     22.0
+    ]
+   }
+  },
+  {
    "k": "P",
    "name": "Pixel 8x8",
    "d": "M12 7L12 9.5L9.5 9.5L9.5 14.5L12 14.5L12 17L14.5 17L14.5 19.5L17 19.5L17 22L22 22L22 14.5L19.5 14.5L19.5 9.5L22 9.5L22 2L17 2L17 4.5L14.5 4.5L14.5 7ZM19.5 14.5L19.5 17L17 17L17 14.5ZM19.5 9.5L17 9.5L17 7L19.5 7ZM2 14.5L2 22L12 22L12 19.5L9.5 19.5L9.5 17L7 17L7 14.5ZM7 9.5L7 7L9.5 7L9.5 4.5L12 4.5L12 2L2 2L2 9.5Z",
@@ -250,6 +267,7 @@
    }
   }
  ],
- "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29Z",
+ "d": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29ZM17.3 12a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z",
+ "ds": "M22 18L22 6L20.71 4.71L13.41 12L20.71 19.29ZM2 18L6 22L18 22L19.29 20.71L11.84 13.25L2 13.25ZM18 2L6 2L2 6L2 10.75L11.84 10.75L19.29 3.29Z",
  "pixel_d": "M2 14.5L2 19.5L4.5 19.5L4.5 22L19.5 22L19.5 19.5L17 19.5L17 17L14.5 17L14.5 14.5ZM19.5 19.5L22 19.5L22 4.5L19.5 4.5L19.5 7L17 7L17 9.5L14.5 9.5L14.5 14.5L17 14.5L17 17L19.5 17ZM14.5 9.5L14.5 7L17 7L17 4.5L19.5 4.5L19.5 2L4.5 2L4.5 4.5L2 4.5L2 9.5Z"
 }

@@ -140,7 +140,7 @@ add("24 px: every part stays separate", f"{len(ok24)} of {len(rows)}", len(ok24)
 rec_ok = all(r["ok16"] for r in rows if r["id"] in ("01", "06", "02"))
 add("Shortlist (PASAK, BILAH, LALUAN) intact at 16 px", "yes" if rec_ok else "no", rec_ok)
 
-from simpang import g1 as simpang_final
+from simpang import final as simpang_final
 _f = simpang_final()
 fin = {px: components(raster(_f.solid, px)) for px in (16, 24, 32)}
 results["final_mark"] = dict(parts=len(_f.pieces()), components=fin, metrics=metrics(_f))

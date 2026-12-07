@@ -37,7 +37,8 @@ for p in D["primitives"]:
 for i in D["icons"]:
     syms.append(f'<symbol id="i-{i["key"]}" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{i["d"]}"/></symbol>')
     syms.append(f'<symbol id="is-{i["key"]}" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{i["ds"]}"/></symbol>')
-syms.append(f'<symbol id="mk" viewBox="0 0 24 24"><path d="{MK["d"]}"/></symbol>')
+syms.append(f'<symbol id="mk" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{MK["d"]}"/></symbol>')
+syms.append(f'<symbol id="mks" viewBox="0 0 24 24"><path d="{MK["ds"]}"/></symbol>')
 syms.append(f'<symbol id="mkp" viewBox="0 0 24 24"><path d="{MK["pixel_d"]}"/></symbol>')
 for v in MK["variants"]:
     syms.append(f'<symbol id="v-{v["k"]}" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{v["d"]}"/></symbol>')
@@ -46,7 +47,7 @@ SPRITE = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"
 # pasak parts for the motion demo
 import sys
 sys.path.insert(0, HERE)
-from simpang import g1 as simpang_final
+from simpang import final as simpang_final
 from tg import fmt
 from shapely.geometry.polygon import orient
 _ps = simpang_final().pieces()
@@ -55,7 +56,7 @@ plate_a = min(_ps, key=lambda p: p.centroid.y)
 plate_b = max(_ps, key=lambda p: p.centroid.y)
 def pd(p):
     return "M" + "L".join(f"{fmt(x)} {fmt(y)}" for x, y in list(orient(p, 1).exterior.coords)[:-1]) + "Z"
-KEYD = pd(key)
+KEYD = pd(key) + "M17.3 12a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
 MOTION_SVG = f'''<svg class="asm" viewBox="-2 -2 28 28" role="img" aria-label="SIMPANG assembly: three plates join around a junction">
 <g class="pa"><path d="{pd(plate_a)}"/></g><g class="pb"><path d="{pd(plate_b)}"/></g>
 <g class="pk"><path fill-rule="evenodd" d="{KEYD}"/></g></svg>'''
@@ -194,15 +195,16 @@ VNOTE = {
     "D": ("Wedge as key", "Clean, but the hole still reads as an eye."),
     "E": ("Asymmetric", "Loses the junction: reads as two plates, not a route."),
     "F": ("Minimal fix", "Fewer points, same eye problem."),
-    "G": ("Final", "Octagonal plate; seams leave at 45 degrees and cross the chamfers at right angles, so no acute corners. No hole, so no eye and no separate small build."),
+    "G": ("Octagon", "Seams leave at 45 degrees and cross the chamfers at right angles, so no acute corners. Briefly the final without the circle."),
     "H": ("Two holes", "Reads as a face."),
     "I": ("Wedge hole", "Eye again."),
     "J": ("All 2.5u", "Heavier and less crisp at 16 px."),
     "K": ("Signature corner", "The hole becomes a bird's eye."),
+    "L": ("Final", "G with the registration circle back in the wedge, as you asked. The circle drops out at 16 to 24 px and in the favicon."),
     "P": ("Pixel sampling", "Superseded by the sampled 8x8 build below."),
 }
-var_html = "".join(f'<li class="var cut7{" fin" if v["k"] == "G" else ""}"><svg viewBox="0 0 24 24"><use href="#v-{v["k"]}"/></svg><b>{v["k"]} {VNOTE[v["k"]][0]}</b><small>{VNOTE[v["k"]][1]}</small></li>' for v in MK["variants"])
-mk_ladder = "".join(f'<svg style="width:{s}px;height:{s}px" viewBox="0 0 24 24"><use href="#mk"/></svg>' for s in (128, 64, 48, 32, 24, 16))
+var_html = "".join(f'<li class="var cut7{" fin" if v["k"] == "L" else ""}"><svg viewBox="0 0 24 24"><use href="#v-{v["k"]}"/></svg><b>{v["k"]} {VNOTE[v["k"]][0]}</b><small>{VNOTE[v["k"]][1]}</small></li>' for v in MK["variants"])
+mk_ladder = "".join(f'<svg style="width:{s}px;height:{s}px" viewBox="0 0 24 24"><use href="#{"mks" if s < 32 else "mk"}"/></svg>' for s in (128, 64, 48, 32, 24, 16))
 mk_tiles = (tile("mk", "#0B0B0C", "#FB9800") + tile("mk", "#F7F6F3", "#1D1D1D") + tile("mk", "#FB9800", "#0B0B0C")
             + '<span class="osm"><svg viewBox="0 0 24 24"><rect width="24" height="24" fill="#0B0B0C"/><g transform="translate(4.8 4.8) scale(.6)" fill="#FB9800"><use href="#mk"/></g></svg></span>')
 mm = MK["metrics"]

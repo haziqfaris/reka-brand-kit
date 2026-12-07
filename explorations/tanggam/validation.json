@@ -2,7 +2,7 @@
  "summary": [
   {
    "check": "SVG files: well-formed XML (ElementTree and xmllint)",
-   "result": "95 of 95",
+   "result": "96 of 96",
    "ok": true,
    "detail": ""
   },
@@ -110,7 +110,7 @@
   },
   {
    "check": "In-page links resolve",
-   "result": "94 links, 0 broken",
+   "result": "96 links, 0 broken",
    "ok": true,
    "detail": ""
   },
@@ -347,8 +347,8 @@
    "metrics": {
     "pieces": 3,
     "min_gap": 2.0,
-    "min_feature": 7.0,
-    "ink": 0.749,
+    "min_feature": 3.25,
+    "ink": 0.736,
     "bounds": [
      2.0,
      2.0,

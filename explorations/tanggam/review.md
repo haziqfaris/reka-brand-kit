@@ -12,11 +12,12 @@ Minimal Cyberpunk stays REKA's identity. Tanggam becomes the construction langua
 The owner chose SIMPANG (candidate 11) on 7 December 2026. It is refined in `reka-mail/` (built by `tools/mark.py` from `tools/simpang.py`):
 
 - **Kept:** the idea. One inbound channel, two outbound routes, three fitted parts around a junction.
-- **Fixed:** the round-2 version had knife-point corners at top and bottom right, and its wedge hole read as an eye (a fish head). The refined mark chamfers all four corners by 4u and moves the junction to the centre, so the two 45-degree seams cross the right-hand chamfers at right angles. Every corner is now 90 or 135 degrees. The hole is gone, so the mark needs no separate small build.
+- **Fixed:** the round-2 version had knife-point corners at top and bottom right. The refined mark chamfers all four corners by 4u and moves the junction to the centre, so the two 45-degree seams cross the right-hand chamfers at right angles. Every corner is now 90 or 135 degrees.
+- **Circle:** the registration circle stays in the wedge (r1.3u at 18.6,12), at the owner's request after a version without it. It drops out in the 16 to 24 px build (`reka-mail-mark-small.svg`) and the favicon.
 - **Spec:** 24u grid, 20u live area; inbound channel 2.5u; outbound seams 2u; three parts, all separate at 16, 24 and 32 px; clear space a quarter of the mark's width; minimum 16 px (tile 24 px).
-- **Files:** `reka-mail-mark.svg` (currentColor) plus orange, ink, near-black, white and secondary-orange builds; dark, light and orange tiles; an OS-mask source; favicon; 8x8 pixel build; construction sheet; clear-space sheet; `spec.json`.
-- **Refinement path:** eleven variants (A to K) and a pixel test in the gallery's REKA-mail section, with why each was kept or dropped.
-- **Risk to watch:** the wedge plus channel can read as a "back" or "share" arrow at a glance. Test it in the product beside real UI icons.
+- **Files:** `reka-mail-mark.svg` (currentColor), `reka-mail-mark-small.svg`, plus orange, ink, near-black, white and secondary-orange builds; dark, light and orange tiles; an OS-mask source; favicon; 8x8 pixel build; construction sheet; clear-space sheet; `spec.json`.
+- **Refinement path:** twelve variants (A to L, L final) and a pixel test in the gallery's REKA-mail section, with why each was kept or dropped.
+- **Risks to watch:** the wedge plus channel can read as a "back" or "share" arrow at a glance, and the circle in the wedge can suggest an eye. Test it in the product beside real UI icons.
 
 The icon family, illustrations L01 to L04 and the assembly motion now use SIMPANG.
 

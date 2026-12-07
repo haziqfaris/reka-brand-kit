@@ -4,7 +4,7 @@ Newest first. Earlier strategy changes: `reference/strategy/` (playbook v0.3, am
 
 ## 7 December 2026: REKA-mail mark direction
 
-- **REKA-mail uses SIMPANG** (junction), candidate 11 of the Tanggam exploration. Owner: "Use Simpang for the REKA Email". Refined on branch `design/tanggam-creative-language` in `explorations/tanggam/reka-mail/`.
+- **REKA-mail uses SIMPANG** (junction), candidate 11 of the Tanggam exploration. Owner: "Use Simpang for the REKA Email". Refined on branch `design/tanggam-creative-language` in `explorations/tanggam/reka-mail/`. The registration circle stays in the wedge (owner's choice, same day), dropped at 16 to 24 px.
 - **Not yet in the kit:** `brand-guidelines.html`, `ai-docs/`, `tokens/` and `assets/` are unchanged until the Tanggam integration is approved (open questions 22 and 23). Whether REKA-mail is a confirmed product, and its colour family, stays open (question 24).
 
 ## 13 November 2026: states, tints and surface steps (tokens 1.1.0)
