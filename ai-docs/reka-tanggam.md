@@ -1,5 +1,5 @@
 # REKA Tanggam: how new symbols are built
-> Export of brand-guidelines.html, section Tanggam construction (Graphic language). Grammar v0.2.
+> Export of brand-guidelines.html, section Tanggam construction (Graphic language). Grammar v0.2 · approved 8 December 2026.
 > Use this when you draw any new REKA symbol: a product mark, an app icon, a pictogram, a pattern or an explanatory illustration.
 
 ## What it is

@@ -9,7 +9,7 @@ import base64, json, os, re, shutil, subprocess, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 TG = os.path.join(ROOT, 'explorations', 'tanggam')
 BASE = 'c7ffc51'
-STATUS = os.environ.get('TG_STATUS', 'Grammar v0.2')  # tag shown on the section
+STATUS = os.environ.get("TG_STATUS", "Grammar v0.2 · approved 8 December 2026")  # tag shown on the section
 
 ORANGE, INK_D, BG_D, INK_L, BG_L, SEC = '#FB9800', '#F1F1F0', '#0B0B0C', '#1D1D1D', '#F7F6F3', '#E65D01'
 

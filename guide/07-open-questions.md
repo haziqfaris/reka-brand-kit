@@ -25,6 +25,4 @@ Decided 10 October 2026 and removed from this list: "Built for Progress" (campai
 
 ## From the Tanggam exploration (7 December 2026, branch design/tanggam-creative-language)
 
-22. **Tanggam grammar v0.2.** Approve, adjust or keep v0.1 (`explorations/tanggam/spec-draft.md`).
-23. **Tanggam primitives and the Motifs rule.** The guidelines say not to invent new motif primitives. Allow Tanggam as a separate kit for building symbols?
 24. **REKA-mail as a product.** Is it confirmed, and which colour family does it take? REKA orange is a placeholder.

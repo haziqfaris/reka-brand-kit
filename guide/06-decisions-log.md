@@ -2,10 +2,17 @@
 
 Newest first. Earlier strategy changes: `reference/strategy/` (playbook v0.3, amendments, RECONCILIATION).
 
+## 8 December 2026: Tanggam in the brand guidelines
+
+- **Tanggam grammar v0.2 is approved** and **Tanggam is its own kit for building new symbols** (product marks, app icons, pictograms, patterns, explanatory illustration). Owner, on a decision card: "Approve both". Closes open questions 22 and 23.
+- **The Motifs rule is scoped:** the HUD primitives stay the kit for interface instrumentation and are not to be added to; new symbols are built with Tanggam. Tanggam never applies to the master mark, wordmark, lockup, the three forces, the HUD, the stripes or Seth Linton, and does not change the 7/9/12 px UI chamfers.
+- **Written into the kit on branch `design/tanggam-creative-language`:** `brand-guidelines.html` section `#tanggam` (plus a Motifs sentence, a Motion card, the REKA-mail product slot and the app tile rule in Digital UI), `ai-docs/reka-tanggam.md` with pointers, `assets/tanggam/`, tokens 1.2.0. Not merged to the default branch yet.
+- **Still open:** REKA-mail as a confirmed product and its colour family (question 24); the orange in the product slot is provisional.
+
 ## 7 December 2026: REKA-mail mark direction
 
 - **REKA-mail uses SIMPANG** (junction), candidate 11 of the Tanggam exploration. Owner: "Use Simpang for the REKA Email". Refined on branch `design/tanggam-creative-language` in `explorations/tanggam/reka-mail/`. The registration circle stays in the wedge (owner's choice, same day), dropped at 16 to 24 px.
-- **Not yet in the kit:** `brand-guidelines.html`, `ai-docs/`, `tokens/` and `assets/` are unchanged until the Tanggam integration is approved (open questions 22 and 23). Whether REKA-mail is a confirmed product, and its colour family, stays open (question 24).
+- **Not yet in the kit** at the time: the integration waited on open questions 22 and 23 (approved 8 December 2026; see the entry above). Whether REKA-mail is a confirmed product, and its colour family, stays open (question 24).
 
 ## 13 November 2026: states, tints and surface steps (tokens 1.1.0)
 
