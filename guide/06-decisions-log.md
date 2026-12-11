@@ -2,6 +2,14 @@
 
 Newest first. Earlier strategy changes: `reference/strategy/` (playbook v0.3, amendments, RECONCILIATION).
 
+## 11 December 2026: PLExyz moves under Harmonik
+
+- **PLExyz sits under Harmonik, not AntaraX** (owner, haziqfaris: "properly sync where PLExyz product family under Harmoniks then under REKA. Right now it is under AntaraX which should be under Heuristiks"). The structure is REKA › Harmonik › PLExyz (Grid, Crowd, Trace and the concepts), beside REKA › Heuristik › AntaraX. This restores the guidelines' own placement (PLExyz as Harmonik's flagship) and settles reconciliation P1; the October rule that PLExyz is an AntaraX product in the Edge family no longer applies.
+- **The PLExyz name stays** as Harmonik's spatial line.
+- **Division names end in "-ik"** (owner: "it should be Malay ish, so it should -ik"): Harmonik, Heuristik, Kinetik, Esoterik. The "-iks" names (Heuristiks, Esoteriks, Data Harmoniks, Tempa Harmoniks) are REKA's internal frameworks, not divisions. This closes the AntaraX kit's open question 34.
+- **Assets:** the approved PLExyz marks (AntaraX kit, 11 October 2026) are copied unchanged into `assets/harmonik/plexyz/` The Harmonik emblem concepts stay private in `haziqfaris/plexyz` until approved. The Harmonik sheet is [10](10-harmonik.md).
+- **Not yet decided:** the credit line, one purple, the Harmonik mark and domains (open questions 18 to 21). `brand-guidelines.html` already places PLExyz under Harmonik and is unchanged.
+
 ## 13 November 2026: states, tints and surface steps (tokens 1.1.0)
 
 - **The kit owns REKA's state colours** (error, success, warning, each with a tint and, for warning, an ink), light and dark, the orange tint and its ink, the light surface steps 1 to 4, an outline for controls, and three dark steps (sunken, surface 3, surface 4). Owner: "Do all", on open question 17 and its recommendation. Added to `brand-guidelines.html` (Color, "States, tints and surface steps"), `ai-docs/reka-colors.md` and `tokens/` 1.1.0.
