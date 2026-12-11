@@ -6,17 +6,18 @@
 
 ## Portfolio and products
 
+P1 (PLExyz) was settled on 11 December 2026: PLExyz sits under Harmonik, as the guidelines say, and no longer under AntaraX ([06](06-decisions-log.md)).
+
 | # | Topic | Guidelines v1.0 (June 2026) | Later decision (October 2026) | Use for now |
 |---|---|---|---|---|
-| P1 | **PLExyz** | REKA product, flagship of the Harmonik division (sensing), purple `#6040CC` | PLExyz Grid and PLExyz Crowd are **AntaraX** products in the Edge family; "REKA does not sell PLExyz, Tinara or AntaraX products as its own" (playbook v0.3, 7 Oct) | October: AntaraX product. REKA may say PLExyz came from Harmonik's research. |
 | P2 | **Tinara** | REKA product, flagship of Esoterik (digital transformation), maroon `#501643`; "business intelligence and performance analytics" | AntaraX closed pilot in the Tide family: "which Malaysian companies to sell to, why, and how to open the conversation" | October |
-| P3 | **What AntaraX is** | "AI operations and inference management platform" (formerly MiC / Mission Control), Heuristik's flagship | AntaraX is REKA's **AI product line**: Yara, Janka and PLExyz Grid, plus closed pilots Frame, PLExyz Crowd, Angka, Tinara, Loom and Motion | October |
-| P4 | **AntaraX sub-names** | Loom = data ingest · Ripple = streaming inference · Frame = vision models · Edge = on-device deployment | Six **families**: Ripple = Operate (Yara) · Edge = Perceive (PLExyz) · Frame = Understand (digital-asset ledger) · Loom = Orchestrate (agents and workflows) · Motion = Navigate (telematics) · Tide = Optimize (Janka, Angka, Tinara) | October |
+| P3 | **What AntaraX is** | "AI operations and inference management platform" (formerly MiC / Mission Control), Heuristik's flagship | AntaraX is REKA's **AI product line**: Yara and Janka, plus closed pilots Frame, Angka, Tinara, Loom and Motion. PLExyz Grid and Crowd left AntaraX for Harmonik on 11 December | October, without PLExyz |
+| P4 | **AntaraX sub-names** | Loom = data ingest · Ripple = streaming inference · Frame = vision models · Edge = on-device deployment | Six **families**: Ripple = Operate (Yara) · Edge = Perceive (PLExyz until 11 December; Edge's future is open question 21) · Frame = Understand (digital-asset ledger) · Loom = Orchestrate (agents and workflows) · Motion = Navigate (telematics) · Tide = Optimize (Janka, Angka, Tinara) | October |
 | P5 | **Missing products** | Yara, Janka, Angka and Motion are not listed | All are AntaraX products or pilots | October |
 | P6 | **OVERride vs Motion** | OVERride (Kinetik): autonomous vehicle and fleet management platform | AntaraX **Motion**: telematics and fleet management, built first for autonomous and remote-controlled vehicles | **Open**: are they the same thing, or is OVERride the Kinetik research platform that Motion productises? (Q1 in 07) |
 | P7 | **AntaraX colour** | Heuristik blue `#1268F7` (ramp `#6AAEFF` / `#0496FF` / `#16366B` / `#0D2850`) | AntaraX blue `#0459F7` from the AntaraX master logo file, with six family colours | AntaraX `#0459F7` on AntaraX surfaces; Heuristik `#1268F7` for the REKA division (Q2) |
-| P8 | **Product colours** | PLExyz purple, Tinara maroon | PLExyz in Edge green `#12B76A`; Tinara in Tide pink `#E9579D` | October on AntaraX surfaces (Q2) |
-| P9 | **Product subdomains** | plexyz / override / antarax / tinara `.reka.re`; console.reka.re; app.reka.re | AntaraX products live on antarax.ai (Angka at antarax.ai/angka; Yara app at yara.antarax.ai) | October for AntaraX products (Q3) |
+| P8 | **Product colours** | PLExyz purple, Tinara maroon | PLExyz in Edge green `#12B76A`; Tinara in Tide pink `#E9579D` | Tinara: October on AntaraX surfaces (Q2). PLExyz: its own violet marks, no Edge green (Q19) |
+| P9 | **Product subdomains** | plexyz / override / antarax / tinara `.reka.re`; console.reka.re; app.reka.re | AntaraX products live on antarax.ai (Angka at antarax.ai/angka; Yara app at yara.antarax.ai) | October for AntaraX products (Q3); PLExyz domains are Q20 |
 
 ## Proof and wording
 

@@ -20,7 +20,7 @@ Company facts, positioning, divisions, colours and products as the guidelines st
 | **Heuristik** | AI-driven applications (AntaraX) | Blue `#1268F7` |
 | **Esoterik** | Digital transformation and humanising technology | Maroon `#501643` |
 
-Divisions are REKA's research homes. Products that become repeatable graduate to AntaraX (below); see 01 for how PLExyz and Tinara are now placed.
+Divisions are REKA's research homes. AntaraX is Heuristik's product line; products that become repeatable there are AntaraX products. PLExyz is Harmonik's product family, not AntaraX's (owner, 11 December 2026; see [10 Harmonik](10-harmonik.md)). See 01 for Tinara.
 
 ## Services: four ways of working
 
